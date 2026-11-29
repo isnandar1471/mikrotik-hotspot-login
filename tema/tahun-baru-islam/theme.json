@@ -1,0 +1,95 @@
+{
+  "meta": {
+    "id": "tahun-baru-islam",
+    "name": "Tahun Baru Islam",
+    "scheme": "dark"
+  },
+  "colors": {
+    "bg": "#0B1B33",
+    "surface": "#12284A",
+    "surfaceAlt": "#0E2240",
+    "stroke": "#24406B",
+    "text": "#EEF3FB",
+    "muted": "#A3B4CF",
+    "primary": "#2DD4BF",
+    "primaryText": "#0B1B33",
+    "soft": "#1B355C",
+    "accent": "#F3D27A",
+    "success": "#2DD4BF",
+    "header": "#0E2240",
+    "announceBg": "#1B355C",
+    "announceText": "#2DD4BF",
+    "heroFrom": "#16345F",
+    "heroTo": "#071223"
+  },
+  "fonts": {
+    "heading": {
+      "family": "Playfair Display",
+      "weight": 700,
+      "url": "fonts/playfair-display-700.woff2"
+    },
+    "body": {
+      "family": "Nunito",
+      "weight": 400,
+      "url": "fonts/nunito-400.woff2"
+    }
+  },
+  "shape": {
+    "radius": 18,
+    "buttonRadius": "pill",
+    "inputRadius": 14,
+    "shadow": "strong"
+  },
+  "images": {
+    "hero": {
+      "mobile": "images/hero-mobile.svg",
+      "desktop": "images/hero-desktop.svg"
+    },
+    "banner": "images/banner.svg",
+    "success": {
+      "mobile": "images/hero-mobile.svg",
+      "desktop": "images/hero-desktop.svg"
+    },
+    "goodbye": {
+      "mobile": "images/hero-mobile.svg",
+      "desktop": "images/hero-desktop.svg"
+    },
+    "error": {
+      "mobile": "images/hero-mobile.svg",
+      "desktop": "images/hero-desktop.svg"
+    },
+    "background": null
+  },
+  "decor": {
+    "cardAccent": "linear-gradient(90deg, transparent, #2DD4BF, transparent)",
+    "headerAccent": null,
+    "backgroundOpacity": 0.05,
+    "extraCss": false,
+    "animation": {
+      "particles": {
+        "type": "stars",
+        "count": 24,
+        "colors": [
+          "#F3D27A",
+          "#FFFFFF"
+        ]
+      },
+      "heroMotion": "twinkle",
+      "buttonEffect": "shine",
+      "successEffect": "stars-rain",
+      "loader": "moon",
+      "easterEgg": null
+    },
+    "badge": {
+      "text": "1 Muharram 1449 H",
+      "position": "card-top-right"
+    },
+    "cardFrame": null,
+    "icons": {
+      "voucher": "🎟",
+      "member": "👤",
+      "online": "🌙"
+    },
+    "countdown": null
+  }
+}

@@ -1,0 +1,19 @@
+# Pesan error MikroTik dalam bahasa Indonesia.
+# Teksnya HARUS sama persis dengan errors.* di tema/default/copy.json,
+# supaya theme lain bisa menggantinya.
+invalid-username = Kode voucher atau password salah. Coba periksa lagi ya.
+uptime-limit = Waktu voucher ini sudah habis.
+traffic-limit = Kuota voucher ini sudah habis.
+user-session-limit = Voucher ini sedang dipakai di perangkat lain.
+invalid-mac = Voucher ini tidak bisa dipakai di perangkat ini.
+wrong-mac-username = Voucher ini tidak bisa dipakai di perangkat ini.
+ippool-empty = Jaringan sedang penuh. Coba lagi beberapa saat.
+auth-in-progress = Sedang memproses login sebelumnya. Tunggu sebentar.
+chap-missing = Browser tidak mengirim data login. Aktifkan JavaScript lalu coba lagi.
+not-logged-in = Kamu belum login.
+radius-timeout = Server sedang sibuk. Tunggu sebentar lalu coba lagi.
+internal-error = Terjadi kesalahan. Coba lagi beberapa saat.
+config-error = Terjadi kesalahan. Coba lagi beberapa saat.
+shutting-down = Terjadi kesalahan. Coba lagi beberapa saat.
+license-session-limit = Terjadi kesalahan. Coba lagi beberapa saat.
+radius-reply = $(error-orig)

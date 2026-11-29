@@ -1,0 +1,88 @@
+{
+  "meta": {
+    "id": "sumpah-pemuda",
+    "name": "Sumpah Pemuda",
+    "scheme": "light"
+  },
+  "colors": {
+    "bg": "#FBF6EC",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#FFFFFF",
+    "stroke": "#E9D9B8",
+    "text": "#1F1A12",
+    "muted": "#7A6B50",
+    "primary": "#B42318",
+    "primaryText": "#FFFFFF",
+    "soft": "#F5EBD6",
+    "accent": "#1F1A12",
+    "header": "#FFFFFF",
+    "announceBg": "#1F1A12",
+    "announceText": "#FBF6EC",
+    "heroFrom": "#B42318",
+    "heroTo": "#5E120C"
+  },
+  "fonts": {
+    "heading": {
+      "family": "Archivo Black",
+      "weight": 400,
+      "url": "fonts/archivo-black-400.woff2"
+    },
+    "body": {
+      "family": "Space Grotesk",
+      "weight": 400,
+      "url": "fonts/space-grotesk-400.woff2"
+    }
+  },
+  "shape": {
+    "radius": 4,
+    "buttonRadius": 4,
+    "inputRadius": 4,
+    "borderWidth": 2,
+    "shadow": "none"
+  },
+  "images": {
+    "hero": {
+      "mobile": "images/hero-mobile.svg",
+      "desktop": "images/hero-desktop.svg"
+    },
+    "banner": "images/banner.svg",
+    "success": {
+      "mobile": "images/hero-mobile.svg",
+      "desktop": "images/hero-desktop.svg"
+    },
+    "goodbye": {
+      "mobile": "images/hero-mobile.svg",
+      "desktop": "images/hero-desktop.svg"
+    },
+    "error": {
+      "mobile": "images/hero-mobile.svg",
+      "desktop": "images/hero-desktop.svg"
+    },
+    "background": null
+  },
+  "decor": {
+    "cardAccent": "linear-gradient(90deg, #B42318 50%, #FFFFFF 50%)",
+    "headerAccent": null,
+    "backgroundOpacity": 0,
+    "extraCss": false,
+    "animation": {
+      "particles": null,
+      "heroMotion": "wave",
+      "buttonEffect": "pulse",
+      "successEffect": "confetti-burst",
+      "loader": "flag",
+      "easterEgg": null
+    },
+    "badge": {
+      "text": "28 Oktober",
+      "position": "card-top-right"
+    },
+    "cardFrame": null,
+    "icons": {
+      "voucher": "🎟",
+      "member": "👤",
+      "online": "🇮🇩"
+    },
+    "countdown": null
+  }
+}

@@ -1,0 +1,4 @@
+/* Imlek: tombol merah bergradasi dengan bingkai emas. */
+.btn:not(.btn-o) { background: linear-gradient(180deg, #E11D2E, #A50E22); box-shadow: inset 0 0 0 1.5px #E8B33A, 0 6px 16px -6px #C8102E; }
+.badge { background: #E8B33A; color: #7A0A1A; }
+.hero-txt h2, .banner-txt h1 { color: #FFE8A3; }

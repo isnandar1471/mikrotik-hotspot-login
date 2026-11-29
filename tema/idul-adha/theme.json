@@ -1,0 +1,92 @@
+{
+  "meta": {
+    "id": "idul-adha",
+    "name": "Idul Adha",
+    "scheme": "light"
+  },
+  "colors": {
+    "bg": "#FBF7F0",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#FFFFFF",
+    "stroke": "#E8DCC6",
+    "text": "#2B2116",
+    "muted": "#7A6A55",
+    "primary": "#8B5E34",
+    "primaryText": "#FFFFFF",
+    "soft": "#F3E9D8",
+    "accent": "#3F7D4E",
+    "header": "#FFFFFF",
+    "announceBg": "#3F7D4E",
+    "announceText": "#FFFFFF",
+    "heroFrom": "#B07D4A",
+    "heroTo": "#5C3B1E"
+  },
+  "fonts": {
+    "heading": {
+      "family": "Lora",
+      "weight": 700,
+      "url": "fonts/lora-700.woff2"
+    },
+    "body": {
+      "family": "Nunito",
+      "weight": 400,
+      "url": "fonts/nunito-400.woff2"
+    }
+  },
+  "shape": {
+    "radius": 16,
+    "buttonRadius": 12,
+    "inputRadius": 12
+  },
+  "images": {
+    "hero": {
+      "mobile": "images/hero-mobile.svg",
+      "desktop": "images/hero-desktop.svg"
+    },
+    "banner": "images/banner.svg",
+    "success": {
+      "mobile": "images/hero-mobile.svg",
+      "desktop": "images/hero-desktop.svg"
+    },
+    "goodbye": {
+      "mobile": "images/hero-mobile.svg",
+      "desktop": "images/hero-desktop.svg"
+    },
+    "error": {
+      "mobile": "images/hero-mobile.svg",
+      "desktop": "images/hero-desktop.svg"
+    },
+    "background": null
+  },
+  "decor": {
+    "cardAccent": "linear-gradient(90deg, #8B5E34, #3F7D4E)",
+    "headerAccent": null,
+    "backgroundOpacity": 0.05,
+    "extraCss": false,
+    "animation": {
+      "particles": {
+        "type": "stars",
+        "count": 14,
+        "colors": [
+          "#E9C46A"
+        ]
+      },
+      "heroMotion": "float",
+      "buttonEffect": null,
+      "successEffect": "stars-rain",
+      "loader": "dots",
+      "easterEgg": null
+    },
+    "badge": {
+      "text": "Idul Adha 1448 H",
+      "position": "card-top-right"
+    },
+    "cardFrame": null,
+    "icons": {
+      "voucher": "🎟",
+      "member": "👤",
+      "online": "🕌"
+    },
+    "countdown": null
+  }
+}

@@ -1,0 +1,7 @@
+$(if http-status == 302)Hotspot login required$(endif)
+$(if http-header == "Location")$(link-redirect)$(endif)
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8"><title>...</title>
+<meta http-equiv="refresh" content="0; url=$(link-redirect)">
+<meta http-equiv="pragma" content="no-cache"><meta http-equiv="expires" content="-1">
+</head><body><p><a href="$(link-redirect)">Lanjutkan</a></p></body></html>

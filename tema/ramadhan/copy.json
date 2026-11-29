@@ -1,0 +1,41 @@
+{
+  "announce": "🌙 Layanan tetap buka 24 jam selama Ramadhan",
+  "footer": "© 2026 {brand} · Ramadhan Kareem",
+  "countdown.text": "Lebaran tinggal {days} hari lagi ✨",
+
+  "login.heroTitle": "Berkah Ramadhan,\ntetap terhubung.",
+  "login.heroSubtitle": "Selamat menunaikan ibadah puasa 1448 H.",
+  "login.title": {
+    "sahur": "Selamat sahur! 🌙",
+    "pagi": "Marhaban ya Ramadhan 🌙",
+    "siang": "Semangat puasanya! 💪",
+    "sore": "Sebentar lagi berbuka 🕌",
+    "berbuka": "Selamat berbuka puasa! 🍵",
+    "malam": "Selamat malam, selamat tarawih 🌙"
+  },
+  "login.subtitle": [
+    "Masukkan kode voucher, lanjutkan ngabuburit online.",
+    "Masukkan kode voucher, tetap terhubung dengan keluarga.",
+    "Masukkan kode voucher dan nikmati Ramadhan penuh berkah."
+  ],
+  "login.button": "Masuk",
+  "login.loading": "Bismillah, sedang masuk…",
+
+  "alogin.title": "Alhamdulillah, kamu sudah online! 🌙",
+  "alogin.subtitle": "Selamat berselancar, {username}. Semoga puasanya lancar.",
+
+  "status.greeting": {
+    "sahur": "Selamat sahur, {username} 🌙",
+    "pagi": "Selamat pagi, {username} 🌙",
+    "siang": "Tetap semangat puasanya, {username} 💪",
+    "sore": "Sebentar lagi berbuka, {username} 🕌",
+    "berbuka": "Selamat berbuka, {username} 🍵",
+    "malam": "Selamat malam, {username} 🌙"
+  },
+  "status.lowTime": "⏰ Waktumu tinggal sedikit. Jangan sampai terputus saat sahur ya!",
+
+  "logout.title": "Terima kasih, sampai jumpa lagi 🤲",
+  "logout.subtitle": "Semoga Ramadhanmu penuh berkah. Ini ringkasan sesimu:",
+
+  "error.title": "Afwan, ada kendala"
+}

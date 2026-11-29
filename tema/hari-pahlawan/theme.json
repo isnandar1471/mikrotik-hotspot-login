@@ -1,0 +1,86 @@
+{
+  "meta": {
+    "id": "hari-pahlawan",
+    "name": "Hari Pahlawan",
+    "scheme": "light"
+  },
+  "colors": {
+    "bg": "#F7F5EF",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#FFFFFF",
+    "stroke": "#DDD6C3",
+    "text": "#22211B",
+    "muted": "#6E6A5C",
+    "primary": "#7F1D1D",
+    "primaryText": "#FFFFFF",
+    "soft": "#ECE7DA",
+    "accent": "#556B2F",
+    "header": "#FFFFFF",
+    "announceBg": "#556B2F",
+    "announceText": "#FFFFFF",
+    "heroFrom": "#7F1D1D",
+    "heroTo": "#2B0A0A"
+  },
+  "fonts": {
+    "heading": {
+      "family": "Oswald",
+      "weight": 700,
+      "url": "fonts/oswald-700.woff2"
+    },
+    "body": {
+      "family": "Poppins",
+      "weight": 400,
+      "url": "fonts/poppins-400.woff2"
+    }
+  },
+  "shape": {
+    "radius": 6,
+    "buttonRadius": 6,
+    "inputRadius": 6
+  },
+  "images": {
+    "hero": {
+      "mobile": "images/hero-mobile.svg",
+      "desktop": "images/hero-desktop.svg"
+    },
+    "banner": "images/banner.svg",
+    "success": {
+      "mobile": "images/hero-mobile.svg",
+      "desktop": "images/hero-desktop.svg"
+    },
+    "goodbye": {
+      "mobile": "images/hero-mobile.svg",
+      "desktop": "images/hero-desktop.svg"
+    },
+    "error": {
+      "mobile": "images/hero-mobile.svg",
+      "desktop": "images/hero-desktop.svg"
+    },
+    "background": null
+  },
+  "decor": {
+    "cardAccent": "linear-gradient(90deg, #7F1D1D, #556B2F)",
+    "headerAccent": null,
+    "backgroundOpacity": 0,
+    "extraCss": false,
+    "animation": {
+      "particles": null,
+      "heroMotion": "wave",
+      "buttonEffect": null,
+      "successEffect": "stars-rain",
+      "loader": "flag",
+      "easterEgg": null
+    },
+    "badge": {
+      "text": "10 November",
+      "position": "card-top-right"
+    },
+    "cardFrame": null,
+    "icons": {
+      "voucher": "🎟",
+      "member": "👤",
+      "online": "🇮🇩"
+    },
+    "countdown": null
+  }
+}

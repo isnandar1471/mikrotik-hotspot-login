@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "id": "kartini",
+    "name": "Hari Kartini",
+    "scheme": "light"
+  },
+  "colors": {
+    "bg": "#FDF6F8",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#FFFFFF",
+    "stroke": "#F2D3DC",
+    "text": "#3A1626",
+    "muted": "#8A5E70",
+    "primary": "#BE185D",
+    "primaryText": "#FFFFFF",
+    "soft": "#FCE7EF",
+    "accent": "#B45309",
+    "header": "#FFFFFF",
+    "announceBg": "#FCE7EF",
+    "announceText": "#9D174D",
+    "heroFrom": "#DB2777",
+    "heroTo": "#831843"
+  },
+  "fonts": {
+    "heading": {
+      "family": "Playfair Display",
+      "weight": 700,
+      "url": "fonts/playfair-display-700.woff2"
+    },
+    "body": {
+      "family": "Nunito",
+      "weight": 400,
+      "url": "fonts/nunito-400.woff2"
+    }
+  },
+  "shape": {
+    "radius": 18,
+    "buttonRadius": "pill",
+    "inputRadius": 14
+  },
+  "images": {
+    "hero": {
+      "mobile": "images/hero-mobile.svg",
+      "desktop": "images/hero-desktop.svg"
+    },
+    "banner": "images/banner.svg",
+    "success": {
+      "mobile": "images/hero-mobile.svg",
+      "desktop": "images/hero-desktop.svg"
+    },
+    "goodbye": {
+      "mobile": "images/hero-mobile.svg",
+      "desktop": "images/hero-desktop.svg"
+    },
+    "error": {
+      "mobile": "images/hero-mobile.svg",
+      "desktop": "images/hero-desktop.svg"
+    },
+    "background": null
+  },
+  "decor": {
+    "cardAccent": "linear-gradient(90deg, #BE185D, #B45309)",
+    "headerAccent": null,
+    "backgroundOpacity": 0.05,
+    "extraCss": false,
+    "animation": {
+      "particles": {
+        "type": "petals",
+        "count": 16,
+        "colors": [
+          "#F9A8D4",
+          "#FBCFE8"
+        ]
+      },
+      "heroMotion": "float",
+      "buttonEffect": null,
+      "successEffect": "confetti-burst",
+      "loader": "dots",
+      "easterEgg": null
+    },
+    "badge": {
+      "text": "21 April",
+      "position": "card-top-right"
+    },
+    "cardFrame": null,
+    "icons": {
+      "voucher": "🎟",
+      "member": "👤",
+      "online": "🌸"
+    },
+    "countdown": null
+  }
+}

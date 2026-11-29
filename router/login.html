@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="pragma" content="no-cache">
+<meta http-equiv="expires" content="-1">
+<meta name="theme-color" content="#FFFFFF">
+<title>Hotspot</title>
+<link rel="icon" href="assets/img/logo.svg">
+<link rel="stylesheet" href="assets/app.css">
+<script>(function(r){r.className+=' js hs-wait';try{var v=JSON.parse(localStorage.getItem('hs.v'));if(v)for(var k in v)r.style.setProperty(k,v[k])}catch(e){}})(document.documentElement)</script>
+
+</head>
+<body data-page="login">
+<header class="hd">
+<div class="hd-in"><span class="logo" role="img" aria-label="Hotspot"></span><span class="brand" data-brand>Hotspot</span></div>
+<div class="hd-accent" aria-hidden="true"></div>
+</header>
+
+<main class="wrap split">
+<section class="hero">
+<div class="art" aria-hidden="true"></div>
+<div class="hero-txt">
+<h2 data-c="login.heroTitle">Internet cepat,
+tinggal masuk.</h2>
+<p data-c="login.heroSubtitle">Stabil untuk belajar, kerja, dan hiburan.</p>
+</div>
+</section>
+
+<div class="side">
+<p class="announce" data-c="announce">📢 Perawatan jaringan setiap Minggu, 02.00–04.00 WIB</p>
+<div class="card acc">
+<div class="card-top">
+<h1 class="h1" data-c="login.title">Selamat datang! 👋</h1>
+<span class="badge" data-badge hidden></span>
+</div>
+<p class="muted" data-sub data-c="login.subtitle">Masukkan kode voucher untuk mulai internetan.</p>
+<p class="countdown" data-c="countdown.text" hidden></p>
+$(if error)<div class="alert" role="alert" data-error>$(error)</div>$(endif)
+<div class="tabs" role="tablist">
+<button type="button" class="tab" role="tab" data-tab="voucher" aria-selected="true"><span data-icon="voucher">🎟</span> <span data-c="login.tabVoucher">Voucher</span></button>
+<button type="button" class="tab" role="tab" data-tab="member" aria-selected="false"><span data-icon="member">👤</span> <span data-c="login.tabMember">Member</span></button>
+</div>
+<form name="login" class="form" action="$(link-login-only)" method="post" autocomplete="off">
+<input type="hidden" name="dst" value="$(link-orig)">
+<input type="hidden" name="popup" value="true">
+<div class="field">
+<label class="lbl" for="u" data-ulabel>Username</label>
+<div class="in"><span class="ic" data-icon="voucher" aria-hidden="true">🎟</span><input id="u" name="username" value="$(username)" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="username"><button type="button" class="ib no-js-hide" data-clear aria-label="Hapus">⌫</button></div>
+</div>
+<div class="field" data-field="password">
+<label class="lbl" for="p" data-c="login.passwordLabel">Password</label>
+<div class="in"><span class="ic" aria-hidden="true">🔒</span><input id="p" name="password" type="password" autocomplete="current-password"><button type="button" class="ib no-js-hide" data-eye aria-label="Tampilkan password">👁</button></div>
+</div>
+<label class="check no-js-hide"><input type="checkbox" data-remember> <span data-c="login.remember">Ingat saya di perangkat ini</span></label>
+<button class="btn" type="submit" data-submit><span data-c="login.button">Masuk →</span></button>
+</form>
+$(if trial == 'yes')<a class="link" href="$(link-login-only)?dst=$(link-orig-esc)&amp;username=T-$(mac-esc)" data-c="login.trial">Belum punya voucher? Coba gratis</a>$(endif)
+<p class="fine" data-c="login.terms">Dengan masuk, kamu setuju dengan syarat &amp; ketentuan.</p>
+</div>
+</div>
+</main>
+<footer class="ft">
+<p data-c="footer">© 2026 Hotspot · Internet untuk semua</p>
+<p>IP $(ip) · MAC $(mac)</p>
+</footer>
+
+$(if chap-id)
+<form name="sendin" action="$(link-login-only)" method="post" hidden>
+<input type="hidden" name="username"><input type="hidden" name="password">
+<input type="hidden" name="dst" value="$(link-orig)"><input type="hidden" name="popup" value="true">
+</form>
+<script src="md5.js"></script>
+<script>window.HS_CHAP=['$(chap-id)','$(chap-challenge)'];</script>
+$(endif)
+<div id="hs" hidden>
+<i data-k="username">$(username)</i>
+<i data-k="ip">$(ip)</i>
+<i data-k="mac">$(mac)</i>
+<i data-k="uptime">$(uptime)</i>
+<i data-k="session-time-left">$(session-time-left)</i>
+<i data-k="bytes-in-nice">$(bytes-in-nice)</i>
+<i data-k="bytes-out-nice">$(bytes-out-nice)</i>
+<i data-k="link-redirect">$(link-redirect)</i>
+</div>
+<script src="assets/pengaturan.js"></script>
+<script src="assets/app.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,98 @@
+{
+  "meta": {
+    "id": "merdeka",
+    "name": "17 Agustus",
+    "scheme": "light"
+  },
+  "colors": {
+    "bg": "#FFF7F5",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#FFFFFF",
+    "stroke": "#FBCACA",
+    "text": "#1C1917",
+    "muted": "#78716C",
+    "primary": "#DC2626",
+    "primaryText": "#FFFFFF",
+    "soft": "#FEE2E2",
+    "accent": "#FACC15",
+    "header": "#FFFFFF",
+    "announceBg": "#DC2626",
+    "announceText": "#FFFFFF",
+    "heroFrom": "#EF4444",
+    "heroTo": "#991B1B"
+  },
+  "fonts": {
+    "heading": {
+      "family": "Poppins",
+      "weight": 800,
+      "url": "fonts/poppins-800.woff2"
+    },
+    "body": {
+      "family": "Poppins",
+      "weight": 400,
+      "url": "fonts/poppins-400.woff2"
+    }
+  },
+  "shape": {
+    "radius": 6,
+    "buttonRadius": 6,
+    "inputRadius": 6
+  },
+  "images": {
+    "hero": {
+      "mobile": "images/hero-mobile.svg",
+      "desktop": "images/hero-desktop.svg"
+    },
+    "banner": "images/banner.svg",
+    "success": {
+      "mobile": "images/hero-mobile.svg",
+      "desktop": "images/hero-desktop.svg"
+    },
+    "goodbye": {
+      "mobile": "images/hero-mobile.svg",
+      "desktop": "images/hero-desktop.svg"
+    },
+    "error": {
+      "mobile": "images/hero-mobile.svg",
+      "desktop": "images/hero-desktop.svg"
+    },
+    "background": null
+  },
+  "decor": {
+    "cardAccent": "linear-gradient(90deg, #DC2626 50%, #E7E5E4 50%)",
+    "headerAccent": "bunting",
+    "extraCss": true,
+    "animation": {
+      "particles": {
+        "type": "confetti",
+        "count": 30,
+        "colors": [
+          "#DC2626",
+          "#FFFFFF",
+          "#FACC15"
+        ]
+      },
+      "heroMotion": "wave",
+      "buttonEffect": "pulse",
+      "successEffect": "fireworks",
+      "loader": "flag",
+      "easterEgg": {
+        "trigger": "logo-tap-5",
+        "effect": "fireworks"
+      }
+    },
+    "badge": {
+      "text": "HUT RI ke-81",
+      "position": "card-top-right"
+    },
+    "icons": {
+      "voucher": "🎟",
+      "member": "👤",
+      "online": "🇮🇩"
+    },
+    "countdown": {
+      "to": "08-17T10:00",
+      "copyKey": "countdown.text"
+    }
+  }
+}

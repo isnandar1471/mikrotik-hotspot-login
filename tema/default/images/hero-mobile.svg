@@ -1,0 +1,22 @@
+<svg viewBox="0 0 350 170" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_5_20652)">
+<rect width="350" height="170" fill="url(#paint0_linear_5_20652)"/>
+<circle cx="48" cy="45.5" r="20" fill="white" fill-opacity="0.15"/>
+<circle cx="332.5" cy="137" r="35" fill="white" fill-opacity="0.12"/>
+<circle cx="257" cy="25.6" r="12" fill="white" fill-opacity="0.2"/>
+<circle cx="61.5" cy="128" r="9" fill="white" fill-opacity="0.25"/>
+<path d="M114.896 72.4959C130.837 56.5553 152.457 47.6 175 47.6C197.543 47.6 219.163 56.5553 235.104 72.4959L227.467 80.1327C213.552 66.2175 194.679 58.4 175 58.4C155.321 58.4 136.448 66.2175 122.533 80.1327L114.896 72.4959Z" fill="white" fill-opacity="0.35"/>
+<path d="M132.574 90.1736C143.826 78.9214 159.087 72.6 175 72.6C190.913 72.6 206.174 78.9214 217.426 90.1736L209.79 97.8104C200.563 88.5836 188.049 83.4 175 83.4C161.951 83.4 149.437 88.5836 140.21 97.8104L132.574 90.1736Z" fill="white" fill-opacity="0.6"/>
+<path d="M150.251 107.851C156.815 101.287 165.717 97.6 175 97.6C184.283 97.6 193.185 101.287 199.749 107.851L192.112 115.488C187.574 110.95 181.418 108.4 175 108.4C168.582 108.4 162.426 110.95 157.888 115.488L150.251 107.851Z" fill="white" fill-opacity="0.9"/>
+<circle cx="175" cy="132.6" r="9" fill="white"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_5_20652" x1="175" y1="0" x2="175" y2="170" gradientUnits="userSpaceOnUse">
+<stop stop-color="#3B82F6"/>
+<stop offset="1" stop-color="#1E3A8A"/>
+</linearGradient>
+<clipPath id="clip0_5_20652">
+<rect width="350" height="170" fill="white"/>
+</clipPath>
+</defs>
+</svg>

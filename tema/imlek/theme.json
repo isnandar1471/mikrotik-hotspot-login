@@ -1,0 +1,96 @@
+{
+  "meta": {
+    "id": "imlek",
+    "name": "Imlek",
+    "scheme": "light"
+  },
+  "colors": {
+    "bg": "#FFF8EE",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#FFFFFF",
+    "stroke": "#F5D5A8",
+    "text": "#3A0D0D",
+    "muted": "#8A5A4A",
+    "primary": "#C8102E",
+    "primaryText": "#FFF4D6",
+    "soft": "#FDE8D0",
+    "accent": "#E8B33A",
+    "header": "#FFFFFF",
+    "announceBg": "#C8102E",
+    "announceText": "#FFE8A3",
+    "heroFrom": "#D7263D",
+    "heroTo": "#7A0A1A"
+  },
+  "fonts": {
+    "heading": {
+      "family": "DM Serif Display",
+      "weight": 400,
+      "url": "fonts/dm-serif-display-400.woff2"
+    },
+    "body": {
+      "family": "Poppins",
+      "weight": 400,
+      "url": "fonts/poppins-400.woff2"
+    }
+  },
+  "shape": {
+    "radius": 10,
+    "buttonRadius": 10,
+    "inputRadius": 10
+  },
+  "images": {
+    "hero": {
+      "mobile": "images/hero-mobile.svg",
+      "desktop": "images/hero-desktop.svg"
+    },
+    "banner": "images/banner.svg",
+    "success": {
+      "mobile": "images/hero-mobile.svg",
+      "desktop": "images/hero-desktop.svg"
+    },
+    "goodbye": {
+      "mobile": "images/hero-mobile.svg",
+      "desktop": "images/hero-desktop.svg"
+    },
+    "error": {
+      "mobile": "images/hero-mobile.svg",
+      "desktop": "images/hero-desktop.svg"
+    },
+    "background": null
+  },
+  "decor": {
+    "cardAccent": "linear-gradient(90deg, #C8102E, #E8B33A, #C8102E)",
+    "headerAccent": "lanterns",
+    "backgroundOpacity": 0.06,
+    "extraCss": true,
+    "animation": {
+      "particles": {
+        "type": "lanterns",
+        "count": 12,
+        "colors": [
+          "#C8102E",
+          "#E8B33A"
+        ]
+      },
+      "heroMotion": "sway",
+      "buttonEffect": "shine",
+      "successEffect": "fireworks",
+      "loader": "spinner",
+      "easterEgg": {
+        "trigger": "logo-tap-5",
+        "effect": "fireworks"
+      }
+    },
+    "badge": {
+      "text": "Gong Xi Fa Cai",
+      "position": "card-top-right"
+    },
+    "cardFrame": "ornament-corners",
+    "icons": {
+      "voucher": "🧧",
+      "member": "👤",
+      "online": "🏮"
+    },
+    "countdown": null
+  }
+}

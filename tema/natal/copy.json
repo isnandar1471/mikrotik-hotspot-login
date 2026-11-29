@@ -1,0 +1,19 @@
+{
+  "announce": "🎄 Selamat Natal! Damai Natal untuk kita semua",
+  "footer": "© 2026 {brand} · Selamat Natal",
+  "countdown.text": "Natal tinggal {days} hari lagi 🎄",
+  "login.heroTitle": "Selamat Natal\n2026",
+  "login.heroSubtitle": "Damai dan sukacita untuk kita semua.",
+  "login.title": "Selamat Natal! 🎄",
+  "login.subtitle": [
+    "Masukkan kode voucher, rayakan Natal bersama orang tersayang.",
+    "Masukkan kode voucher dan kirim ucapan Natalmu."
+  ],
+  "login.button": "Masuk",
+  "login.loading": "Membuka kado…",
+  "alogin.title": "Kamu sudah online! 🎁",
+  "alogin.subtitle": "Selamat Natal, {username}. Semoga damai menyertaimu.",
+  "status.greeting": "Selamat Natal, {username} 🎄",
+  "logout.title": "Sampai jumpa lagi! 🎄",
+  "logout.subtitle": "Selamat merayakan Natal. Ini ringkasan sesimu:"
+}

@@ -1,0 +1,85 @@
+{
+  "meta": {
+    "id": "nyepi",
+    "name": "Nyepi",
+    "scheme": "dark"
+  },
+  "colors": {
+    "bg": "#141414",
+    "surface": "#1E1E1E",
+    "surfaceAlt": "#191919",
+    "stroke": "#333333",
+    "text": "#F2EEE6",
+    "muted": "#A39E94",
+    "primary": "#C9A86A",
+    "primaryText": "#141414",
+    "soft": "#2A2A2A",
+    "accent": "#C9A86A",
+    "success": "#C9A86A",
+    "header": "#181818",
+    "announceBg": "#2A2A2A",
+    "announceText": "#E6D3AA",
+    "heroFrom": "#2A2A2A",
+    "heroTo": "#0A0A0A"
+  },
+  "fonts": {
+    "heading": {
+      "family": "Lora",
+      "weight": 700,
+      "url": "fonts/lora-700.woff2"
+    },
+    "body": {
+      "family": "Nunito",
+      "weight": 400,
+      "url": "fonts/nunito-400.woff2"
+    }
+  },
+  "shape": {
+    "radius": 14,
+    "buttonRadius": 10,
+    "inputRadius": 10,
+    "shadow": "none"
+  },
+  "images": {
+    "hero": {
+      "mobile": "images/hero-mobile.svg",
+      "desktop": "images/hero-desktop.svg"
+    },
+    "banner": "images/banner.svg",
+    "success": {
+      "mobile": "images/hero-mobile.svg",
+      "desktop": "images/hero-desktop.svg"
+    },
+    "goodbye": {
+      "mobile": "images/hero-mobile.svg",
+      "desktop": "images/hero-desktop.svg"
+    },
+    "error": {
+      "mobile": "images/hero-mobile.svg",
+      "desktop": "images/hero-desktop.svg"
+    },
+    "background": null
+  },
+  "decor": {
+    "cardAccent": null,
+    "headerAccent": null,
+    "backgroundOpacity": 0,
+    "extraCss": false,
+    "animation": {
+      "particles": null,
+      "heroMotion": null,
+      "buttonEffect": null,
+      "successEffect": null,
+      "loader": "dots",
+      "easterEgg": null
+    },
+    "badge": null,
+    "cardFrame": null,
+    "icons": {
+      "voucher": "🎟",
+      "member": "👤",
+      "online": "●"
+    },
+    "countdown": null
+  }
+}

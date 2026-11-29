@@ -1,0 +1,90 @@
+{
+  "meta": {
+    "id": "default",
+    "name": "Default",
+    "scheme": "light"
+  },
+  "colors": {
+    "bg": "#EEF4FF",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#FFFFFF",
+    "stroke": "#C7D7FB",
+    "text": "#0F172A",
+    "muted": "#64748B",
+    "primary": "#2563EB",
+    "primaryText": "#FFFFFF",
+    "soft": "#DBE7FE",
+    "accent": "#38BDF8",
+    "success": "#16A34A",
+    "danger": "#DC2626",
+    "header": "#FFFFFF",
+    "announceBg": "#DBE7FE",
+    "announceText": "#1E3A8A",
+    "heroFrom": "#3B82F6",
+    "heroTo": "#1E3A8A"
+  },
+  "fonts": {
+    "heading": {
+      "family": "Plus Jakarta Sans",
+      "weight": 800,
+      "url": "fonts/plus-jakarta-sans-800.woff2"
+    },
+    "body": {
+      "family": "Plus Jakarta Sans",
+      "weight": 400,
+      "url": "fonts/plus-jakarta-sans-400.woff2"
+    },
+    "fallback": "system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif"
+  },
+  "shape": {
+    "radius": 16,
+    "buttonRadius": 12,
+    "inputRadius": 12,
+    "borderWidth": 1,
+    "shadow": "soft"
+  },
+  "images": {
+    "logo": "images/logo.svg",
+    "favicon": "images/logo.svg",
+    "hero": {
+      "mobile": "images/hero-mobile.svg",
+      "desktop": "images/hero-desktop.svg"
+    },
+    "banner": "images/banner.svg",
+    "success": {
+      "mobile": "images/hero-mobile.svg",
+      "desktop": "images/hero-desktop.svg"
+    },
+    "goodbye": {
+      "mobile": "images/hero-mobile.svg",
+      "desktop": "images/hero-desktop.svg"
+    },
+    "error": {
+      "mobile": "images/hero-mobile.svg",
+      "desktop": "images/hero-desktop.svg"
+    },
+    "background": null
+  },
+  "decor": {
+    "cardAccent": null,
+    "headerAccent": null,
+    "backgroundOpacity": 0,
+    "extraCss": false,
+    "animation": {
+      "particles": null,
+      "heroMotion": "float",
+      "buttonEffect": null,
+      "successEffect": "confetti-burst",
+      "loader": "spinner",
+      "easterEgg": null
+    },
+    "badge": null,
+    "cardFrame": null,
+    "icons": {
+      "voucher": "🎟",
+      "member": "👤",
+      "online": "●"
+    },
+    "countdown": null
+  }
+}

@@ -1,0 +1,7 @@
+$(if http-status == 302)Hotspot status$(endif)
+$(if http-header == "Location")$(link-status)$(endif)
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8"><title>...</title>
+<meta http-equiv="refresh" content="0; url=$(link-status)">
+<meta http-equiv="pragma" content="no-cache"><meta http-equiv="expires" content="-1">
+</head><body><p><a href="$(link-status)">Lanjutkan</a></p></body></html>

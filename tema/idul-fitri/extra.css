@@ -1,0 +1,7 @@
+/* Idul Fitri: motif anyaman ketupat tipis di pengumuman dan aksen emas. */
+.announce {
+  background-image: repeating-linear-gradient(45deg, rgba(255, 255, 255, .08) 0 6px, transparent 6px 12px),
+    repeating-linear-gradient(-45deg, rgba(255, 255, 255, .08) 0 6px, transparent 6px 12px);
+}
+.badge { background: #D4A72C; color: #12301F; }
+.icon.ok { box-shadow: 0 0 0 6px rgba(212, 167, 44, .2); }

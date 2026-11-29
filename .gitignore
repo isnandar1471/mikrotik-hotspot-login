@@ -1,0 +1,23 @@
+# Rahasia: token Figma & API key (JANGAN di-upload)
+.mcp.json
+.env
+.env.*
+*.key
+*.pem
+
+# Pengaturan lokal editor / Claude
+.vscode/
+.idea/
+.claude/settings.local.json
+
+# File sampah sistem operasi
+.DS_Store
+Thumbs.db
+desktop.ini
+*~
+*.tmp
+*.bak
+*.log
+
+# Sisa perkakas Node (proyek ini tidak memakainya)
+node_modules/

@@ -1,0 +1,20 @@
+{
+  "themeMode": "auto",
+  "activeTheme": "default",
+  "allowPreview": true,
+  "themes": [
+    { "id": "natal", "name": "Natal", "priority": 15, "schedule": [{ "from": "12-18", "to": "12-27" }] },
+    { "id": "tahun-baru", "name": "Tahun Baru", "priority": 15, "schedule": [{ "from": "12-28", "to": "01-03" }] },
+    { "id": "imlek", "name": "Imlek", "priority": 15, "schedule": [{ "from": "2027-02-01", "to": "2027-02-07", "note": "Tahun Baru Imlek 2578 Kongzili: 6 Februari 2027 (SKB 3 Menteri)" }] },
+    { "id": "ramadhan", "name": "Ramadhan", "priority": 10, "schedule": [{ "from": "2027-02-08", "to": "2027-03-09", "note": "Perkiraan 1 Ramadhan 1448 H s/d malam takbiran; menunggu Keputusan Menteri Agama" }] },
+    { "id": "nyepi", "name": "Nyepi", "priority": 25, "schedule": [{ "from": "2027-03-08", "to": "2027-03-08", "note": "Hari Suci Nyepi, Tahun Baru Saka 1949: 8 Maret 2027 (SKB 3 Menteri)" }] },
+    { "id": "idul-fitri", "name": "Idul Fitri", "priority": 20, "schedule": [{ "from": "2027-03-10", "to": "2027-03-20", "note": "Idulfitri 1448 H: 10–11 Maret 2027 (SKB 3 Menteri), menunggu Keputusan Menteri Agama" }] },
+    { "id": "kartini", "name": "Hari Kartini", "priority": 10, "schedule": [{ "from": "04-19", "to": "04-22" }] },
+    { "id": "idul-adha", "name": "Idul Adha", "priority": 20, "schedule": [{ "from": "2027-05-15", "to": "2027-05-19", "note": "Iduladha 1448 H: 17 Mei 2027 (SKB 3 Menteri), menunggu Keputusan Menteri Agama" }] },
+    { "id": "waisak", "name": "Waisak", "priority": 15, "schedule": [{ "from": "2027-05-20", "to": "2027-05-22", "note": "Hari Raya Waisak 2571 BE: 20 Mei 2027 (SKB 3 Menteri)" }] },
+    { "id": "tahun-baru-islam", "name": "Tahun Baru Islam", "priority": 15, "schedule": [{ "from": "2027-06-05", "to": "2027-06-08", "note": "Perkiraan 1 Muharram 1449 H (±6 Juni 2027); cek SKB 3 Menteri" }] },
+    { "id": "merdeka", "name": "17 Agustus", "priority": 10, "schedule": [{ "from": "08-01", "to": "08-31" }] },
+    { "id": "sumpah-pemuda", "name": "Sumpah Pemuda", "priority": 10, "schedule": [{ "from": "10-25", "to": "10-29" }] },
+    { "id": "hari-pahlawan", "name": "Hari Pahlawan", "priority": 10, "schedule": [{ "from": "11-08", "to": "11-11" }] }
+  ]
+}

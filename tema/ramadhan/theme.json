@@ -1,0 +1,101 @@
+{
+  "meta": {
+    "id": "ramadhan",
+    "name": "Ramadhan",
+    "scheme": "dark"
+  },
+  "colors": {
+    "bg": "#082A1F",
+    "surface": "#0F3A2C",
+    "surfaceAlt": "#0A2F23",
+    "stroke": "#2A5E4B",
+    "text": "#F7F1E1",
+    "muted": "#A9C2B5",
+    "primary": "#D9A62E",
+    "primaryText": "#082A1F",
+    "soft": "#174A39",
+    "accent": "#F3D27A",
+    "success": "#F3D27A",
+    "header": "#0B3326",
+    "announceBg": "#174A39",
+    "announceText": "#F3D27A",
+    "heroFrom": "#0E4A37",
+    "heroTo": "#041A13"
+  },
+  "fonts": {
+    "heading": {
+      "family": "Playfair Display",
+      "weight": 700,
+      "url": "fonts/playfair-display-700.woff2"
+    },
+    "body": {
+      "family": "Nunito",
+      "weight": 400,
+      "url": "fonts/nunito-400.woff2"
+    }
+  },
+  "shape": {
+    "radius": 20,
+    "buttonRadius": "pill",
+    "inputRadius": 14,
+    "shadow": "strong"
+  },
+  "images": {
+    "hero": {
+      "mobile": "images/hero-mobile.svg",
+      "desktop": "images/hero-desktop.svg"
+    },
+    "banner": "images/banner.svg",
+    "success": {
+      "mobile": "images/hero-mobile.svg",
+      "desktop": "images/hero-desktop.svg"
+    },
+    "goodbye": {
+      "mobile": "images/hero-mobile.svg",
+      "desktop": "images/hero-desktop.svg"
+    },
+    "error": {
+      "mobile": "images/hero-mobile.svg",
+      "desktop": "images/hero-desktop.svg"
+    },
+    "background": null
+  },
+  "decor": {
+    "cardAccent": "linear-gradient(90deg, transparent, #D9A62E, transparent)",
+    "headerAccent": "lanterns",
+    "backgroundOpacity": 0.06,
+    "extraCss": true,
+    "animation": {
+      "particles": {
+        "type": "stars",
+        "count": 24,
+        "colors": [
+          "#F3D27A",
+          "#FFF1C1"
+        ]
+      },
+      "heroMotion": "sway",
+      "buttonEffect": "shine",
+      "successEffect": "stars-rain",
+      "loader": "moon",
+      "easterEgg": {
+        "trigger": "logo-tap-5",
+        "effect": "lanterns"
+      }
+    },
+    "badge": {
+      "text": "Spesial Ramadhan",
+      "position": "card-top-right"
+    },
+    "cardFrame": "ornament-corners",
+    "icons": {
+      "voucher": "🏮",
+      "member": "👤",
+      "online": "🌙"
+    },
+    "countdown": {
+      "to": "2027-03-10T00:00:00+07:00",
+      "copyKey": "countdown.text"
+    }
+  }
+}

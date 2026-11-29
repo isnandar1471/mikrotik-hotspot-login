@@ -1,0 +1,97 @@
+{
+  "meta": {
+    "id": "idul-fitri",
+    "name": "Idul Fitri",
+    "scheme": "light"
+  },
+  "colors": {
+    "bg": "#F4FAF6",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#FFFFFF",
+    "stroke": "#CDE6D6",
+    "text": "#12301F",
+    "muted": "#5D7A68",
+    "primary": "#15803D",
+    "primaryText": "#FFFFFF",
+    "soft": "#DCF2E3",
+    "accent": "#D4A72C",
+    "header": "#FFFFFF",
+    "announceBg": "#15803D",
+    "announceText": "#FFFFFF",
+    "heroFrom": "#22A559",
+    "heroTo": "#0B5A2B"
+  },
+  "fonts": {
+    "heading": {
+      "family": "Amiri",
+      "weight": 700,
+      "url": "fonts/amiri-700.woff2"
+    },
+    "body": {
+      "family": "Nunito",
+      "weight": 400,
+      "url": "fonts/nunito-400.woff2"
+    }
+  },
+  "shape": {
+    "radius": 18,
+    "buttonRadius": "pill",
+    "inputRadius": 14
+  },
+  "images": {
+    "hero": {
+      "mobile": "images/hero-mobile.svg",
+      "desktop": "images/hero-desktop.svg"
+    },
+    "banner": "images/banner.svg",
+    "success": {
+      "mobile": "images/hero-mobile.svg",
+      "desktop": "images/hero-desktop.svg"
+    },
+    "goodbye": {
+      "mobile": "images/hero-mobile.svg",
+      "desktop": "images/hero-desktop.svg"
+    },
+    "error": {
+      "mobile": "images/hero-mobile.svg",
+      "desktop": "images/hero-desktop.svg"
+    },
+    "background": null
+  },
+  "decor": {
+    "cardAccent": "linear-gradient(90deg, #15803D, #D4A72C, #15803D)",
+    "headerAccent": "garland",
+    "backgroundOpacity": 0.05,
+    "extraCss": true,
+    "animation": {
+      "particles": {
+        "type": "petals",
+        "count": 20,
+        "colors": [
+          "#D4A72C",
+          "#22A559",
+          "#FFFFFF"
+        ]
+      },
+      "heroMotion": "sway",
+      "buttonEffect": "shine",
+      "successEffect": "confetti-burst",
+      "loader": "dots",
+      "easterEgg": {
+        "trigger": "logo-tap-5",
+        "effect": "fireworks"
+      }
+    },
+    "badge": {
+      "text": "Idul Fitri 1448 H",
+      "position": "card-top-right"
+    },
+    "cardFrame": "ornament-corners",
+    "icons": {
+      "voucher": "🎟",
+      "member": "👤",
+      "online": "🌙"
+    },
+    "countdown": null
+  }
+}

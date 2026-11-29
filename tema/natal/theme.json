@@ -1,0 +1,99 @@
+{
+  "meta": {
+    "id": "natal",
+    "name": "Natal",
+    "scheme": "light"
+  },
+  "colors": {
+    "bg": "#F6FAF7",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#FFFFFF",
+    "stroke": "#D6E6DA",
+    "text": "#1A2E22",
+    "muted": "#5F7767",
+    "primary": "#B91C1C",
+    "primaryText": "#FFFFFF",
+    "soft": "#E3F0E7",
+    "accent": "#166534",
+    "header": "#FFFFFF",
+    "announceBg": "#166534",
+    "announceText": "#FFFFFF",
+    "heroFrom": "#1F7A44",
+    "heroTo": "#0B3B20"
+  },
+  "fonts": {
+    "heading": {
+      "family": "Fraunces",
+      "weight": 700,
+      "url": "fonts/fraunces-700.woff2"
+    },
+    "body": {
+      "family": "Nunito",
+      "weight": 400,
+      "url": "fonts/nunito-400.woff2"
+    }
+  },
+  "shape": {
+    "radius": 16,
+    "buttonRadius": "pill",
+    "inputRadius": 14
+  },
+  "images": {
+    "hero": {
+      "mobile": "images/hero-mobile.svg",
+      "desktop": "images/hero-desktop.svg"
+    },
+    "banner": "images/banner.svg",
+    "success": {
+      "mobile": "images/hero-mobile.svg",
+      "desktop": "images/hero-desktop.svg"
+    },
+    "goodbye": {
+      "mobile": "images/hero-mobile.svg",
+      "desktop": "images/hero-desktop.svg"
+    },
+    "error": {
+      "mobile": "images/hero-mobile.svg",
+      "desktop": "images/hero-desktop.svg"
+    },
+    "background": null
+  },
+  "decor": {
+    "cardAccent": "repeating-linear-gradient(90deg, #B91C1C 0 12px, #FFFFFF 12px 24px)",
+    "headerAccent": "garland",
+    "backgroundOpacity": 0,
+    "extraCss": true,
+    "animation": {
+      "particles": {
+        "type": "snow",
+        "count": 36,
+        "colors": [
+          "#FFFFFF",
+          "#DCEFE2"
+        ]
+      },
+      "heroMotion": "twinkle",
+      "buttonEffect": "shine",
+      "successEffect": "stars-rain",
+      "loader": "spinner",
+      "easterEgg": {
+        "trigger": "logo-tap-5",
+        "effect": "snow"
+      }
+    },
+    "badge": {
+      "text": "Selamat Natal",
+      "position": "card-top-right"
+    },
+    "cardFrame": null,
+    "icons": {
+      "voucher": "🎁",
+      "member": "👤",
+      "online": "🎄"
+    },
+    "countdown": {
+      "to": "12-25T00:00",
+      "copyKey": "countdown.text"
+    }
+  }
+}

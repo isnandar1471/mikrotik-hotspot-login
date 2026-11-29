@@ -1,0 +1,5 @@
+/* Ramadhan: cahaya keemasan lembut pada judul, badge, dan tombol. */
+.hero-txt h2, .banner-txt h1 { text-shadow: 0 2px 16px rgba(243, 210, 122, .35); }
+.badge { box-shadow: 0 0 0 2px rgba(243, 210, 122, .35); }
+.card { border-color: rgba(217, 166, 46, .35); }
+.icon.ok { box-shadow: 0 0 0 6px rgba(217, 166, 46, .18); }

@@ -1,0 +1,27 @@
+{
+  "announce": "🎉 Dirgahayu RI ke-81 · Bersatu, berdaulat, maju!",
+  "footer": "© 2026 {brand} · Merdeka!",
+  "countdown.text": "Detik-detik proklamasi: {days} hari lagi 🇮🇩",
+
+  "login.heroTitle": "Dirgahayu\nRepublik Indonesia ke-81",
+  "login.heroSubtitle": "17 Agustus 1945 – 17 Agustus 2026",
+  "login.title": "Merdeka! 🇮🇩",
+  "login.subtitle": [
+    "Masukkan kode voucher dan rayakan kemerdekaan online.",
+    "Masukkan kode voucher, siap ikut lomba 17-an?",
+    "Masukkan kode voucher. Sekali merdeka, tetap online!"
+  ],
+  "login.button": "Masuk, Merdeka!",
+  "login.loading": "Mengibarkan bendera…",
+
+  "alogin.title": "Merdeka! Kamu sudah online 🇮🇩",
+  "alogin.subtitle": "Selamat berselancar, {username}. Dirgahayu Indonesia!",
+
+  "status.greeting": "Semangat juang, {username}! 🇮🇩",
+  "status.lowTime": "⏰ Waktumu tinggal sedikit, pejuang! Siapkan voucher baru.",
+
+  "logout.title": "Terima kasih, pejuang! 🫡",
+  "logout.subtitle": "Sampai jumpa di perayaan berikutnya. Ini ringkasan sesimu:",
+
+  "error.title": "Waduh, ada kendala"
+}

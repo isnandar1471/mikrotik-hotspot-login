@@ -1,0 +1,3 @@
+/* Tahun Baru: tombol gradasi pesta dan judul berkilau. */
+.btn:not(.btn-o) { background: linear-gradient(90deg, #F5C542, #E879F9); color: #0A0A1F; }
+.hero-txt h2, .banner-txt h1 { background: linear-gradient(90deg, #fff, #F5C542); -webkit-background-clip: text; background-clip: text; color: transparent; }

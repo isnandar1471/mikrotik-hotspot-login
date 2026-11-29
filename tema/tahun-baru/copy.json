@@ -1,0 +1,18 @@
+{
+  "announce": "🎆 Selamat Tahun Baru 2027!",
+  "footer": "© 2027 {brand} · Selamat Tahun Baru",
+  "countdown.text": "Tahun baru tinggal {days} hari lagi 🎆",
+  "login.heroTitle": "Selamat Tahun Baru\n2027",
+  "login.heroSubtitle": "Tahun baru, semangat baru.",
+  "login.title": "Selamat Tahun Baru! 🎆",
+  "login.subtitle": [
+    "Masukkan kode voucher dan sambut 2027.",
+    "Masukkan kode voucher, kirim resolusimu ke dunia."
+  ],
+  "login.button": "Masuk  ✨",
+  "login.loading": "3… 2… 1…",
+  "alogin.title": "Kamu sudah online! 🎉",
+  "alogin.subtitle": "Selamat tahun baru, {username}!",
+  "status.greeting": "Happy new year, {username}! 🎆",
+  "logout.title": "Sampai jumpa di 2027! 🎆"
+}

@@ -1,0 +1,5 @@
+/* 17 Agustus: badge berkibar dan garis merah-putih di bawah header. */
+.badge { transform-origin: left center; animation: merdeka-flag 1.4s ease-in-out infinite alternate; }
+@keyframes merdeka-flag { to { transform: rotate(-3deg) skewX(-4deg); } }
+.hd { box-shadow: inset 0 -3px 0 #DC2626; }
+@media (prefers-reduced-motion: reduce) { .badge { animation: none; } }

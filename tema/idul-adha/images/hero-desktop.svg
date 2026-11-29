@@ -1,0 +1,32 @@
+<svg viewBox="0 0 792 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_5_21143)">
+<rect width="792" height="600" fill="url(#paint0_linear_5_21143)"/>
+<circle cx="685.92" cy="155.2" r="51.2" fill="#F6D365" fill-opacity="0.95"/>
+<circle cx="685.92" cy="155.2" r="88" fill="#F6D365" fill-opacity="0.15"/>
+<ellipse cx="237.6" cy="444" rx="356.4" ry="180" fill="#4E8F5D"/>
+<ellipse cx="594" cy="468" rx="396" ry="180" fill="#3F7D4E"/>
+<rect x="637.92" y="251.2" width="73.6" height="28.8" fill="#2F5E3A"/>
+<path d="M650.72 251.2C650.72 248.048 651.341 244.927 652.547 242.016C653.753 239.104 655.521 236.458 657.749 234.229C659.978 232.001 662.624 230.233 665.536 229.027C668.447 227.821 671.568 227.2 674.72 227.2C677.872 227.2 680.993 227.821 683.904 229.027C686.816 230.233 689.462 232.001 691.691 234.229C693.919 236.458 695.687 239.104 696.893 242.016C698.099 244.927 698.72 248.048 698.72 251.2L674.72 251.2L650.72 251.2Z" fill="#2F5E3A"/>
+<rect x="716.32" y="216" width="8" height="64" fill="#2F5E3A"/>
+<rect x="468.32" y="280" width="9.6" height="38.4" rx="3.2" fill="#FFF8EC"/>
+<rect x="487.52" y="280" width="9.6" height="38.4" rx="3.2" fill="#FFF8EC"/>
+<rect x="532.32" y="280" width="9.6" height="38.4" rx="3.2" fill="#FFF8EC"/>
+<rect x="551.52" y="280" width="9.6" height="38.4" rx="3.2" fill="#FFF8EC"/>
+<rect x="458.72" y="235.2" width="115.2" height="60.8" rx="30.4" fill="#FFF8EC"/>
+<rect x="548.32" y="200" width="41.6" height="51.2" rx="17.6" fill="#FFF8EC"/>
+<rect x="449.12" y="241.6" width="19.2" height="9.6" rx="4.8" fill="#FFF8EC"/>
+<ellipse cx="549.92" cy="215.2" rx="11.2" ry="5.6" fill="#EADBC4"/>
+<path d="M554.72 193.6C554.72 191.239 555.373 188.925 556.606 186.912C557.84 184.899 559.606 183.267 561.709 182.195C563.812 181.123 566.171 180.654 568.524 180.84C570.878 181.025 573.134 181.857 575.044 183.245L572.034 187.387C570.888 186.554 569.535 186.055 568.123 185.944C566.711 185.833 565.295 186.114 564.033 186.757C562.771 187.4 561.712 188.38 560.972 189.587C560.232 190.795 559.84 192.184 559.84 193.6H554.72Z" fill="#5C3B1E"/>
+<circle cx="577.12" cy="219.2" r="3.2" fill="#5C3B1E"/>
+<path d="M573.92 267.2L568.378 252.8H579.463L573.92 267.2Z" fill="#EADBC4"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_5_21143" x1="396" y1="0" x2="396" y2="600" gradientUnits="userSpaceOnUse">
+<stop stop-color="#B07D4A"/>
+<stop offset="1" stop-color="#5C3B1E"/>
+</linearGradient>
+<clipPath id="clip0_5_21143">
+<rect width="792" height="600" fill="white"/>
+</clipPath>
+</defs>
+</svg>

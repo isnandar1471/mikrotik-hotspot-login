@@ -1,0 +1,18 @@
+{
+  "announce": "🕌 Selamat Hari Raya Idul Adha 1448 H",
+  "footer": "© 2027 {brand} · Selamat Idul Adha",
+  "login.heroTitle": "Selamat Hari Raya\nIdul Adha 1448 H",
+  "login.heroSubtitle": "Semangat berkurban, semangat berbagi.",
+  "login.title": "Selamat Idul Adha 🐐",
+  "login.subtitle": [
+    "Masukkan kode voucher untuk mulai internetan.",
+    "Masukkan kode voucher, bagikan kebahagiaan Idul Adha."
+  ],
+  "login.button": "Masuk",
+  "alogin.title": "Kamu sudah online! 🕌",
+  "alogin.subtitle": "Selamat Idul Adha, {username}. Semoga ibadah kurbanmu diterima.",
+  "status.greeting": "Selamat Idul Adha, {username} 🕌",
+  "logout.title": "Terima kasih, sampai jumpa lagi 🤲",
+  "logout.subtitle": "Selamat berbagi bersama keluarga. Ini ringkasan sesimu:",
+  "error.title": "Mohon maaf, ada kendala"
+}

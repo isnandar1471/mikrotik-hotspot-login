@@ -1,0 +1,62 @@
+<svg viewBox="0 0 792 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_5_21665)">
+<rect width="792" height="600" fill="url(#paint0_linear_5_21665)"/>
+<circle cx="438.77" cy="45.6286" r="1.46259" fill="white" fill-opacity="0.258592"/>
+<circle cx="709.324" cy="344.488" r="0.989614" fill="white" fill-opacity="0.200207"/>
+<circle cx="26.1585" cy="3.94263" r="1.99146" fill="white" fill-opacity="0.272022"/>
+<circle cx="478.022" cy="359.186" r="0.867747" fill="white" fill-opacity="0.427237"/>
+<circle cx="683.609" cy="17.3712" r="1.65681" fill="white" fill-opacity="0.564702"/>
+<circle cx="13.7622" cy="318.599" r="1.52296" fill="white" fill-opacity="0.594836"/>
+<circle cx="517.107" cy="82.0751" r="0.94722" fill="white" fill-opacity="0.498"/>
+<circle cx="654.601" cy="234.736" r="1.99865" fill="white" fill-opacity="0.3373"/>
+<circle cx="5.19119" cy="178.525" r="0.898681" fill="white" fill-opacity="0.21746"/>
+<circle cx="555.519" cy="133.419" r="1.60032" fill="white" fill-opacity="0.216577"/>
+<circle cx="622.173" cy="276.454" r="1.58206" fill="white" fill-opacity="0.335225"/>
+<circle cx="1.31892" cy="46.9574" r="0.909522" fill="white" fill-opacity="0.496086"/>
+<circle cx="592.039" cy="344.289" r="1.99963" fill="white" fill-opacity="0.59433"/>
+<circle cx="587.185" cy="3.32544" r="0.934815" fill="white" fill-opacity="0.565934"/>
+<circle cx="2.17188" cy="360.226" r="1.54175" fill="white" fill-opacity="0.429404"/>
+<circle cx="625.787" cy="16.2125" r="1.63927" fill="white" fill-opacity="0.273712"/>
+<circle cx="550.812" cy="319.778" r="0.876913" fill="white" fill-opacity="0.200318"/>
+<circle cx="6.94682" cy="80.7595" r="1.9944" fill="white" fill-opacity="0.257052"/>
+<circle cx="656.864" cy="236.424" r="0.975775" fill="white" fill-opacity="0.406941"/>
+<circle cx="513.505" cy="176.267" r="1.48171" fill="white" fill-opacity="0.552307"/>
+<circle cx="15.0255" cy="136.257" r="1.694" fill="white" fill-opacity="0.598418"/>
+<circle cx="685.783" cy="273.294" r="0.84973" fill="white" fill-opacity="0.515226"/>
+<circle cx="474.89" cy="49.9459" r="1.98299" fill="white" fill-opacity="0.356944"/>
+<circle cx="26.7014" cy="342.061" r="1.02114" fill="white" fill-opacity="0.22672"/>
+<circle cx="712.401" cy="4.29533" r="1.42082" fill="white" fill-opacity="0.209418"/>
+<circle cx="434.74" cy="360.751" r="1.74568" fill="white" fill-opacity="0.316314"/>
+<circle cx="42.699" cy="14.3019" r="0.828255" fill="white" fill-opacity="0.477745"/>
+<circle cx="735.726" cy="322.657" r="1.96554" fill="white" fill-opacity="0.588512"/>
+<circle cx="393.767" cy="77.4986" r="1.07043" fill="white" fill-opacity="0.576431"/>
+<circle cx="63.0948" cy="239.505" r="1.35972" fill="white" fill-opacity="0.449374"/>
+<circle cx="687.52" cy="156.8" r="36.8" fill="#E6D3AA" fill-opacity="0.9"/>
+<circle cx="687.52" cy="156.8" r="72" fill="#E6D3AA" fill-opacity="0.08"/>
+<ellipse cx="522.72" cy="584" rx="256" ry="96" fill="#E6D3AA" fill-opacity="0.14"/>
+<rect x="381.92" y="564.8" width="124.8" height="35.2" fill="black"/>
+<rect x="538.72" y="564.8" width="124.8" height="35.2" fill="black"/>
+<rect x="401.12" y="536" width="105.6" height="28.8" fill="black"/>
+<rect x="538.72" y="536" width="105.6" height="28.8" fill="black"/>
+<rect x="420.32" y="510.4" width="86.4" height="25.6" fill="black"/>
+<rect x="538.72" y="510.4" width="86.4" height="25.6" fill="black"/>
+<rect x="439.52" y="484.8" width="67.2" height="25.6" fill="black"/>
+<rect x="538.72" y="484.8" width="67.2" height="25.6" fill="black"/>
+<rect x="458.72" y="462.4" width="48" height="22.4" fill="black"/>
+<rect x="538.72" y="462.4" width="48" height="22.4" fill="black"/>
+<rect x="477.92" y="440" width="28.8" height="22.4" fill="black"/>
+<rect x="538.72" y="440" width="28.8" height="22.4" fill="black"/>
+<rect x="493.92" y="420.8" width="12.8" height="19.2" fill="black"/>
+<rect x="538.72" y="420.8" width="12.8" height="19.2" fill="black"/>
+<rect y="593.6" width="792" height="6.4" fill="black"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_5_21665" x1="396" y1="0" x2="396" y2="600" gradientUnits="userSpaceOnUse">
+<stop stop-color="#2A2A2A"/>
+<stop offset="1" stop-color="#0A0A0A"/>
+</linearGradient>
+<clipPath id="clip0_5_21665">
+<rect width="792" height="600" fill="white"/>
+</clipPath>
+</defs>
+</svg>

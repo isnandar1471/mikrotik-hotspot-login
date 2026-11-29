@@ -1,0 +1,32 @@
+<svg viewBox="0 0 350 170" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_5_21124)">
+<rect width="350" height="170" fill="url(#paint0_linear_5_21124)"/>
+<circle cx="277" cy="47" r="32" fill="#F6D365" fill-opacity="0.95"/>
+<circle cx="277" cy="47" r="55" fill="#F6D365" fill-opacity="0.15"/>
+<ellipse cx="105" cy="166" rx="157.5" ry="51" fill="#4E8F5D"/>
+<ellipse cx="262.5" cy="181" rx="175" ry="51" fill="#3F7D4E"/>
+<rect x="247" y="107" width="46" height="18" fill="#2F5E3A"/>
+<path d="M255 107C255 105.03 255.388 103.08 256.142 101.26C256.896 99.4399 258.001 97.7863 259.393 96.3934C260.786 95.0005 262.44 93.8956 264.26 93.1418C266.08 92.388 268.03 92 270 92C271.97 92 273.92 92.388 275.74 93.1418C277.56 93.8956 279.214 95.0005 280.607 96.3934C281.999 97.7863 283.104 99.4399 283.858 101.26C284.612 103.08 285 105.03 285 107L270 107L255 107Z" fill="#2F5E3A"/>
+<rect x="296" y="85" width="5" height="40" fill="#2F5E3A"/>
+<rect x="141" y="125" width="6" height="24" rx="2" fill="#FFF8EC"/>
+<rect x="153" y="125" width="6" height="24" rx="2" fill="#FFF8EC"/>
+<rect x="181" y="125" width="6" height="24" rx="2" fill="#FFF8EC"/>
+<rect x="193" y="125" width="6" height="24" rx="2" fill="#FFF8EC"/>
+<rect x="135" y="97" width="72" height="38" rx="19" fill="#FFF8EC"/>
+<rect x="191" y="75" width="26" height="32" rx="11" fill="#FFF8EC"/>
+<rect x="129" y="101" width="12" height="6" rx="3" fill="#FFF8EC"/>
+<ellipse cx="192" cy="84.5" rx="7" ry="3.5" fill="#EADBC4"/>
+<path d="M195 71C195 69.5246 195.408 68.078 196.179 66.82C196.95 65.562 198.054 64.5418 199.368 63.8719C200.683 63.2021 202.157 62.9089 203.628 63.0247C205.099 63.1404 206.509 63.6607 207.702 64.5279L205.821 67.1167C205.105 66.5964 204.259 66.2843 203.377 66.2148C202.494 66.1453 201.61 66.3213 200.821 66.7232C200.032 67.1251 199.37 67.7372 198.907 68.492C198.445 69.2468 198.2 70.1148 198.2 71H195Z" fill="#5C3B1E"/>
+<circle cx="209" cy="87" r="2" fill="#5C3B1E"/>
+<path d="M207 117L203.536 108H210.464L207 117Z" fill="#EADBC4"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_5_21124" x1="175" y1="0" x2="175" y2="170" gradientUnits="userSpaceOnUse">
+<stop stop-color="#B07D4A"/>
+<stop offset="1" stop-color="#5C3B1E"/>
+</linearGradient>
+<clipPath id="clip0_5_21124">
+<rect width="350" height="170" fill="white"/>
+</clipPath>
+</defs>
+</svg>

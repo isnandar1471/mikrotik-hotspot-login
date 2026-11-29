@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "id": "waisak",
+    "name": "Waisak",
+    "scheme": "light"
+  },
+  "colors": {
+    "bg": "#FFFAF0",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#FFFFFF",
+    "stroke": "#F1DDB4",
+    "text": "#3B2A12",
+    "muted": "#86704D",
+    "primary": "#D97706",
+    "primaryText": "#FFFFFF",
+    "soft": "#FDF0D5",
+    "accent": "#F59E0B",
+    "header": "#FFFFFF",
+    "announceBg": "#FDF0D5",
+    "announceText": "#92400E",
+    "heroFrom": "#F59E0B",
+    "heroTo": "#9A3412"
+  },
+  "fonts": {
+    "heading": {
+      "family": "Fraunces",
+      "weight": 700,
+      "url": "fonts/fraunces-700.woff2"
+    },
+    "body": {
+      "family": "Nunito",
+      "weight": 400,
+      "url": "fonts/nunito-400.woff2"
+    }
+  },
+  "shape": {
+    "radius": 18,
+    "buttonRadius": "pill",
+    "inputRadius": 14
+  },
+  "images": {
+    "hero": {
+      "mobile": "images/hero-mobile.svg",
+      "desktop": "images/hero-desktop.svg"
+    },
+    "banner": "images/banner.svg",
+    "success": {
+      "mobile": "images/hero-mobile.svg",
+      "desktop": "images/hero-desktop.svg"
+    },
+    "goodbye": {
+      "mobile": "images/hero-mobile.svg",
+      "desktop": "images/hero-desktop.svg"
+    },
+    "error": {
+      "mobile": "images/hero-mobile.svg",
+      "desktop": "images/hero-desktop.svg"
+    },
+    "background": null
+  },
+  "decor": {
+    "cardAccent": "linear-gradient(90deg, transparent, #F59E0B, transparent)",
+    "headerAccent": null,
+    "backgroundOpacity": 0,
+    "extraCss": false,
+    "animation": {
+      "particles": {
+        "type": "lanterns",
+        "count": 10,
+        "colors": [
+          "#F59E0B",
+          "#FDE68A"
+        ]
+      },
+      "heroMotion": "float",
+      "buttonEffect": null,
+      "successEffect": "stars-rain",
+      "loader": "dots",
+      "easterEgg": null
+    },
+    "badge": {
+      "text": "Waisak 2571 BE",
+      "position": "card-top-right"
+    },
+    "cardFrame": null,
+    "icons": {
+      "voucher": "🎟",
+      "member": "👤",
+      "online": "🪷"
+    },
+    "countdown": null
+  }
+}

@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="pragma" content="no-cache">
+<meta http-equiv="expires" content="-1">
+<meta name="theme-color" content="#FFFFFF">
+<title>Hotspot</title>
+<link rel="icon" href="assets/img/logo.svg">
+<link rel="stylesheet" href="assets/app.css">
+<script>(function(r){r.className+=' js hs-wait';try{var v=JSON.parse(localStorage.getItem('hs.v'));if(v)for(var k in v)r.style.setProperty(k,v[k])}catch(e){}})(document.documentElement)</script>
+
+<meta http-equiv="refresh" content="8; url=$(link-redirect)">
+</head>
+<body data-page="alogin">
+<header class="hd">
+<div class="hd-in"><span class="logo" role="img" aria-label="Hotspot"></span><span class="brand" data-brand>Hotspot</span></div>
+<div class="hd-accent" aria-hidden="true"></div>
+</header>
+
+<main class="wrap split">
+<section class="hero">
+<div class="art" aria-hidden="true"></div>
+<div class="hero-txt">
+<h2 data-c="login.heroTitle">Internet cepat,
+tinggal masuk.</h2>
+<p data-c="login.heroSubtitle">Stabil untuk belajar, kerja, dan hiburan.</p>
+</div>
+</section>
+
+<div class="side">
+<div class="card acc center">
+<div class="icon ok" aria-hidden="true">✓</div>
+<h1 class="h1" data-c="alogin.title">Yeay, kamu sudah online! 🎉</h1>
+<p class="muted" data-c="alogin.subtitle">Halo $(username), selamat berselancar.</p>
+<div class="redirect">
+<span data-redirecting>Mengalihkan dalam 3 detik…</span>
+<div class="track"><i></i></div>
+</div>
+<a class="btn" href="$(link-redirect)" data-continue><span data-c="alogin.buttonContinue">Lanjutkan</span></a>
+<a class="btn btn-o" href="$(link-status)"><span data-c="alogin.buttonStatus">Lihat status &amp; sisa waktu</span></a>
+</div>
+</div>
+</main>
+<footer class="ft">
+<p data-c="footer">© 2026 Hotspot · Internet untuk semua</p>
+<p>IP $(ip) · MAC $(mac)</p>
+</footer>
+
+<div id="hs" hidden>
+<i data-k="username">$(username)</i>
+<i data-k="ip">$(ip)</i>
+<i data-k="mac">$(mac)</i>
+<i data-k="uptime">$(uptime)</i>
+<i data-k="session-time-left">$(session-time-left)</i>
+<i data-k="bytes-in-nice">$(bytes-in-nice)</i>
+<i data-k="bytes-out-nice">$(bytes-out-nice)</i>
+<i data-k="link-redirect">$(link-redirect)</i>
+</div>
+<script src="assets/pengaturan.js"></script>
+<script src="assets/app.js"></script>
+
+</body>
+</html>

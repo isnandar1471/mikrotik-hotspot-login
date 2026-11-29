@@ -1,0 +1,19 @@
+{
+  "announce": "🏮 Selamat Tahun Baru Imlek 2578 · Gong Xi Fa Cai!",
+  "footer": "© 2027 {brand} · Gong Xi Fa Cai",
+  "login.heroTitle": "Selamat Tahun Baru\nImlek 2578",
+  "login.heroSubtitle": "Semoga sehat, bahagia, dan sejahtera di Tahun Kambing.",
+  "login.title": "Gong Xi Fa Cai! 🧧",
+  "login.subtitle": [
+    "Masukkan kode voucher, rayakan Imlek bersama keluarga.",
+    "Masukkan kode voucher dan kirim angpao digitalmu."
+  ],
+  "login.button": "Masuk",
+  "login.loading": "Menyalakan lampion…",
+  "alogin.title": "Kamu sudah online! 🏮",
+  "alogin.subtitle": "Gong Xi Fa Cai, {username}! Semoga rezeki melimpah.",
+  "status.greeting": "Gong Xi Fa Cai, {username}! 🧧",
+  "logout.title": "Sampai jumpa lagi! 🏮",
+  "logout.subtitle": "Semoga tahun ini penuh berkah. Ini ringkasan sesimu:",
+  "error.title": "Waduh, ada kendala"
+}

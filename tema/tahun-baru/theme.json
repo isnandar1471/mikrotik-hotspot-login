@@ -1,0 +1,102 @@
+{
+  "meta": {
+    "id": "tahun-baru",
+    "name": "Tahun Baru",
+    "scheme": "dark"
+  },
+  "colors": {
+    "bg": "#0A0A1F",
+    "surface": "#15153A",
+    "surfaceAlt": "#10102E",
+    "stroke": "#2C2C63",
+    "text": "#F5F3FF",
+    "muted": "#A9A6D6",
+    "primary": "#F5C542",
+    "primaryText": "#0A0A1F",
+    "soft": "#22224D",
+    "accent": "#E879F9",
+    "success": "#F5C542",
+    "header": "#0F0F2B",
+    "announceBg": "#22224D",
+    "announceText": "#F5C542",
+    "heroFrom": "#2A1B5E",
+    "heroTo": "#07071A"
+  },
+  "fonts": {
+    "heading": {
+      "family": "Space Grotesk",
+      "weight": 700,
+      "url": "fonts/space-grotesk-700.woff2"
+    },
+    "body": {
+      "family": "Space Grotesk",
+      "weight": 400,
+      "url": "fonts/space-grotesk-400.woff2"
+    }
+  },
+  "shape": {
+    "radius": 16,
+    "buttonRadius": "pill",
+    "inputRadius": 14,
+    "shadow": "strong"
+  },
+  "images": {
+    "hero": {
+      "mobile": "images/hero-mobile.svg",
+      "desktop": "images/hero-desktop.svg"
+    },
+    "banner": "images/banner.svg",
+    "success": {
+      "mobile": "images/hero-mobile.svg",
+      "desktop": "images/hero-desktop.svg"
+    },
+    "goodbye": {
+      "mobile": "images/hero-mobile.svg",
+      "desktop": "images/hero-desktop.svg"
+    },
+    "error": {
+      "mobile": "images/hero-mobile.svg",
+      "desktop": "images/hero-desktop.svg"
+    },
+    "background": null
+  },
+  "decor": {
+    "cardAccent": "linear-gradient(90deg, #F5C542, #E879F9, #38BDF8)",
+    "headerAccent": null,
+    "backgroundOpacity": 0,
+    "extraCss": true,
+    "animation": {
+      "particles": {
+        "type": "fireworks",
+        "count": 8,
+        "colors": [
+          "#F5C542",
+          "#E879F9",
+          "#38BDF8"
+        ]
+      },
+      "heroMotion": "twinkle",
+      "buttonEffect": "pulse",
+      "successEffect": "fireworks",
+      "loader": "spinner",
+      "easterEgg": {
+        "trigger": "logo-tap-5",
+        "effect": "confetti-burst"
+      }
+    },
+    "badge": {
+      "text": "Happy New Year",
+      "position": "card-top-right"
+    },
+    "cardFrame": null,
+    "icons": {
+      "voucher": "🎟",
+      "member": "👤",
+      "online": "✨"
+    },
+    "countdown": {
+      "to": "01-01T00:00",
+      "copyKey": "countdown.text"
+    }
+  }
+}

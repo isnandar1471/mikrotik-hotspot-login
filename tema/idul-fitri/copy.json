@@ -1,0 +1,21 @@
+{
+  "announce": "🌙 Selamat Hari Raya Idul Fitri 1448 H · Mohon maaf lahir dan batin",
+  "footer": "© 2027 {brand} · Taqabbalallahu minna wa minkum",
+  "login.heroTitle": "Selamat Hari Raya\nIdul Fitri 1448 H",
+  "login.heroSubtitle": "Mohon maaf lahir dan batin.",
+  "login.title": "Minal aidin wal faizin 🤲",
+  "login.subtitle": [
+    "Masukkan kode voucher, kabari keluarga di kampung halaman.",
+    "Masukkan kode voucher dan bagikan momen Lebaranmu.",
+    "Masukkan kode voucher, silaturahmi tetap tersambung."
+  ],
+  "login.button": "Masuk",
+  "login.loading": "Menyambungkan silaturahmi…",
+  "alogin.title": "Kamu sudah online! 🌙",
+  "alogin.subtitle": "Selamat Lebaran, {username}. Mohon maaf lahir dan batin.",
+  "status.greeting": "Selamat Lebaran, {username} 🤲",
+  "status.lowTime": "⏰ Waktumu tinggal sedikit. Jangan lupa kirim ucapan Lebaran sebelum habis!",
+  "logout.title": "Mohon maaf lahir dan batin 🤲",
+  "logout.subtitle": "Selamat berkumpul bersama keluarga. Ini ringkasan sesimu:",
+  "error.title": "Mohon maaf, ada kendala"
+}
