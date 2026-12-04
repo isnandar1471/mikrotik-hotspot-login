@@ -42,7 +42,8 @@ Banner gambar bergilir di semua halaman (login, alogin, status, logout, error). 
 
 ## Gambar
 
-- Ukuran: **800×200** (HP) dan **1760×440** (desktop) untuk rasio 4:1.
+- Ukuran (rasio 4:1): **`image` 800×200** (wajib, dipakai di HP/tablet) dan **`imageDesktop` 1480×370** (opsional, layar ≥ 960px). Tanpa `imageDesktop`, gambar 800×200 dipakai juga di desktop dan agak kurang tajam di halaman status.
+- Kalau `ratio` diganti, sesuaikan tinggi gambar: tinggi = lebar ÷ rasio. Gambar yang rasionya beda akan terpotong (tengah tetap terlihat).
 - Format JPG/WebP, usahakan **≤ 60 KB**. Gambar dimuat sebelum pengguna login, jadi makin kecil makin cepat.
 - Tulisan & tombol ajakan ("Lihat promo →") dibuat langsung di gambar. Halaman hanya menambah label "Iklan" di pojok kanan atas dan titik penanda di bawah, jadi biarkan area itu tidak berisi tulisan penting.
 
