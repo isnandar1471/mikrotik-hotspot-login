@@ -215,7 +215,9 @@
     $$('[data-brand]').forEach(function (e) { e.textContent = brand; });
     var logo = $('.logo');
     if (logo) logo.setAttribute('aria-label', brand);
-    d.title = brand;
+    // Pertahankan label halaman dari <title> ("Login | ..."), ganti bagian brand saja.
+    var sep = d.title.indexOf(' | ');
+    d.title = (sep >= 0 ? d.title.slice(0, sep + 3) : '') + brand;
   }
 
   // ---------- pesan error MikroTik ----------
