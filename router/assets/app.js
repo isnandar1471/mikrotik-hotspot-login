@@ -24,6 +24,7 @@
     'status.limitLabel': 'Batas waktu',
     'status.validUntil': 'Berlaku sampai',
     'status.lowTime': '⏰ Waktumu tinggal sedikit, siapkan voucher baru ya.',
+    'ads.label': 'Iklan',
     'footer': '© 2026 {brand} · Internet untuk semua'
   };
 
@@ -327,6 +328,128 @@
     applyCopy();
   }
 
+  // ---------- iklan ----------
+  // Data dari tema/iklan.json. Slot [data-ads] tetap hidden selama tidak ada iklan yang bisa tampil.
+
+  var adSlot = $('[data-ads]');
+  var adTimer = null;
+  var ONLINE_PAGES = { status: 1, alogin: 1 }; // di halaman lain link ke luar diblokir walled garden
+
+  function adUrl(p) { return typeof p === 'string' && !/^(https?:|data:|\/)/.test(p) ? base + p : p; }
+
+  /** Iklan yang aktif, untuk halaman ini, dan sesuai jadwal (WIB). */
+  function pickAds(cfg) {
+    if (!isObj(cfg) || cfg.enabled === false || !Array.isArray(cfg.ads)) return [];
+    var day = wib();
+    return cfg.ads.filter(function (a) {
+      return isObj(a) && a.image &&
+        (!Array.isArray(a.pages) || a.pages.indexOf(page) >= 0) &&
+        (!Array.isArray(a.schedule) || !a.schedule.length || a.schedule.some(function (s) { return inSchedule(s, day); }));
+    });
+  }
+
+  /** Urutan acak berbobot: weight lebih besar cenderung tampil lebih dulu. */
+  function weightedShuffle(list) {
+    return list
+      .map(function (a) { return { a: a, k: Math.pow(Math.random(), 1 / Math.max(+a.weight || 1, 0.01)) }; })
+      .sort(function (x, y) { return y.k - x.k; })
+      .map(function (x) { return x.a; });
+  }
+
+  function renderAds(cfg) {
+    if (!adSlot) return;
+    clearInterval(adTimer);
+    adSlot.hidden = true;
+    adSlot.textContent = '';
+    var ads = weightedShuffle(pickAds(cfg));
+    if (!ads.length) return;
+
+    var ratio = String(cfg.ratio || '');
+    adSlot.style.setProperty('--ad-ratio', /^\d+(\.\d+)?\s*\/\s*\d+(\.\d+)?$/.test(ratio) ? ratio : '4 / 1');
+
+    var slides = [], cur = 0;
+    var label = d.createElement('span');
+    label.className = 'ad-label';
+    label.setAttribute('data-c', 'ads.label'); // ikut diperbarui applyCopy() saat theme termuat
+    label.textContent = text('ads.label') || 'Iklan';
+    var dots = d.createElement('div');
+    dots.className = 'ad-dots';
+    dots.setAttribute('aria-hidden', 'true');
+
+    function sync() {
+      if (!slides.length) { clearInterval(adTimer); adSlot.hidden = true; return; }
+      cur %= slides.length;
+      dots.textContent = '';
+      dots.hidden = slides.length < 2;
+      slides.forEach(function (s, i) {
+        var on = i === cur;
+        s.classList.toggle('on', on);
+        s.setAttribute('aria-hidden', String(!on));
+        if (s.tagName === 'A') s.tabIndex = on ? 0 : -1;
+        var dot = d.createElement('i');
+        if (on) dot.className = 'on';
+        dots.appendChild(dot);
+      });
+    }
+    function drop(el) {
+      var i = slides.indexOf(el);
+      if (i < 0) return;
+      slides.splice(i, 1);
+      el.remove();
+      if (cur > i) cur--;
+      sync();
+    }
+
+    ads.forEach(function (a) {
+      var linked = typeof a.link === 'string' && /^https?:\/\//.test(a.link) && (ONLINE_PAGES[page] || a.linkBeforeLogin);
+      var el = d.createElement(linked ? 'a' : 'div');
+      el.className = 'ad';
+      if (linked) { el.href = a.link; el.target = '_blank'; el.rel = 'noopener sponsored'; }
+      var pic = d.createElement('picture');
+      if (a.imageDesktop) {
+        var src = d.createElement('source');
+        src.media = '(min-width: 960px)';
+        src.srcset = adUrl(a.imageDesktop);
+        pic.appendChild(src);
+      }
+      var img = d.createElement('img');
+      img.alt = a.alt || '';
+      img.decoding = 'async';
+      // Slot baru muncul setelah ada gambar yang berhasil dimuat; gambar gagal dibuang dari giliran.
+      img.onload = function () { if (slides.indexOf(el) >= 0) adSlot.hidden = false; };
+      img.onerror = function () { drop(el); };
+      img.src = adUrl(a.image);
+      pic.appendChild(img);
+      el.appendChild(pic);
+      adSlot.appendChild(el);
+      slides.push(el);
+    });
+    adSlot.appendChild(label);
+    adSlot.appendChild(dots);
+    sync();
+
+    adTimer = setInterval(function () {
+      if (d.hidden || slides.length < 2) return;
+      cur++;
+      sync();
+    }, Math.max(3, +cfg.interval || 6) * 1000);
+  }
+
+  function loadAds() {
+    if (!adSlot) return;
+    var cachedAds = load('hs.ads');
+    if (cachedAds) renderAds(cachedAds);
+    getJson(base + 'iklan.json').then(function (cfg) {
+      save('hs.ads', cfg);
+      if (JSON.stringify(cfg) !== JSON.stringify(cachedAds)) renderAds(cfg);
+    }).catch(function (e) {
+      // TypeError = jaringan gagal: tetap pakai cache. Selain itu (404, JSON rusak): iklan dianggap tidak ada.
+      if (e instanceof TypeError) return;
+      save('hs.ads', null);
+      renderAds(null);
+    });
+  }
+
   // ---------- efek ----------
 
   function fxBox(id, z) {
@@ -531,6 +654,7 @@
   if (page === 'alogin') initAlogin();
   initEasterEgg();
   applyCopy();
+  loadAds();
 
   // Theme terakhir yang tersimpan di HP: langsung dipakai supaya tidak berkedip.
   var cached = load('hs.theme');

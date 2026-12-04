@@ -6,8 +6,8 @@ Halaman login, status, dan logout hotspot MikroTik dengan theme yang berganti ot
 
 ```
 router/    → disalin ke router (Winbox → Files). Pengaturan: router/assets/pengaturan.js
-tema/      → dibaca halaman dari GitHub Pages. Theme aktif & jadwal: tema/config.json
-panduan/   → TEMA.md: isi file theme
+tema/      → dibaca halaman dari GitHub Pages. Theme aktif & jadwal: tema/config.json, iklan: tema/iklan.json
+panduan/   → TEMA.md: isi file theme · IKLAN.md: memasang banner iklan
 ```
 
 ## Pemasangan
@@ -42,6 +42,10 @@ Edit `tema/config.json` (bisa langsung di github.com), lalu commit. Perubahan te
 - Coba theme di HP sendiri tanpa mengaktifkannya: buka halaman login dengan tambahan `?theme=<id>`. `?theme=off` untuk berhenti.
 
 Router hanya perlu disalin ulang kalau ada file di `router/` yang berubah.
+
+## Iklan
+
+Taruh gambar di `tema/iklan/`, daftarkan di `ads` pada `tema/iklan.json`, lalu commit. Selama `ads` kosong, bagian iklan tidak tampil sama sekali. Detail di [panduan/IKLAN.md](panduan/IKLAN.md).
 
 ## Yang perlu dijaga
 
