@@ -6,7 +6,7 @@
 <meta http-equiv="pragma" content="no-cache">
 <meta http-equiv="expires" content="-1">
 <meta name="theme-color" content="#FFFFFF">
-<title>Hotspot</title>
+<title>$(hostname)</title>
 <link rel="icon" href="assets/img/logo.svg">
 <link rel="stylesheet" href="assets/app.css">
 <script>(function(r){r.className+=' js hs-wait';try{var v=JSON.parse(localStorage.getItem('hs.v'));if(v)for(var k in v)r.style.setProperty(k,v[k])}catch(e){}})(document.documentElement)</script>
@@ -14,7 +14,7 @@
 </head>
 <body data-page="status">
 <header class="hd">
-<div class="hd-in"><span class="logo" role="img" aria-label="Hotspot"></span><span class="brand" data-brand>Hotspot</span></div>
+<div class="hd-in"><span class="logo" role="img" aria-label="$(hostname)"></span><span class="brand" data-brand>$(hostname)</span></div>
 <div class="hd-accent" aria-hidden="true"></div>
 </header>
 
@@ -61,11 +61,12 @@
 </div>
 </main>
 <footer class="ft">
-<p data-c="footer">© 2026 Hotspot · Internet untuk semua</p>
+<p data-c="footer">© 2026 $(hostname) · Internet untuk semua</p>
 <p>IP $(ip) · MAC $(mac)</p>
 </footer>
 
 <div id="hs" hidden>
+<i data-k="hostname">$(hostname)</i>
 <i data-k="username">$(username)</i>
 <i data-k="ip">$(ip)</i>
 <i data-k="mac">$(mac)</i>

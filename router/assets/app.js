@@ -175,11 +175,13 @@
   function save(k, v) { try { if (store) { if (v == null) store.removeItem(k); else store.setItem(k, JSON.stringify(v)); } } catch (e) { /* penuh/diblokir */ } }
 
   var page = body.getAttribute('data-page') || 'login';
-  var brand = C.brandName || 'Hotspot';
 
   // Nilai dari router di blok tersembunyi #hs (aman walau username mengandung tanda kutip).
   var hs = {};
   $$('#hs [data-k]').forEach(function (e) { hs[e.getAttribute('data-k')] = e.textContent.trim(); });
+
+  // brandName manual menang; kosong = pakai $(hostname) router.
+  var brand = C.brandName || hs.hostname || 'Hotspot';
 
   var vars = {
     username: hs.username, ip: hs.ip, mac: hs.mac, uptime: hs.uptime, timeLeft: hs['session-time-left'],

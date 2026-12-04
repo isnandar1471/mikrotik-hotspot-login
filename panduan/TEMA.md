@@ -63,6 +63,8 @@ Nilai teks bisa berupa:
 
 Placeholder (pakai `{…}`, **bukan** `$(…)`): `{username}`, `{ip}`, `{mac}`, `{uptime}`, `{timeLeft}`, `{download}`, `{upload}`, `{brand}`, `{seconds}`, `{days}`.
 
+`{brand}` berisi `brandName` di `router/assets/pengaturan.js`, atau hostname router (DNS Name di Hotspot Server Profile) jika `brandName` dikosongkan.
+
 Daftar kunci lengkap ada di `tema/default/copy.json`. Yang paling sering diubah:
 
 | Kunci | Muncul di |

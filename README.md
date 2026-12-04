@@ -18,7 +18,7 @@ panduan/   → TEMA.md: isi file theme
 
 | Isian | Isi |
 |---|---|
-| `brandName` | nama hotspot |
+| `brandName` | nama hotspot; kosongkan (`''`) untuk memakai hostname router (DNS Name di Hotspot Server Profile) |
 | `themeBaseUrl` | `https://<username>.github.io/<nama-repo>/tema/` |
 | `voucherPassword` | `'same'` = password sama dengan kode voucher, `'empty'` = tanpa password |
 

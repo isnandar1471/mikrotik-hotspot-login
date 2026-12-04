@@ -2,7 +2,9 @@
 // Edit nilai di bawah, simpan, lalu upload ulang file ini ke router (folder assets/).
 window.HS_PENGATURAN = {
   // Nama hotspot: tampil di header, judul tab, dan {brand} di teks theme.
-  brandName: 'Hotspot',
+  // Kosongkan ('') untuk memakai hostname router (DNS Name di Hotspot Server Profile;
+  // jika DNS Name kosong, yang tampil adalah IP hotspot). Isi untuk nama manual.
+  brandName: '',
 
   // Alamat folder tema/ di GitHub Pages: https://<username>.github.io/<nama-repo>/tema/  (akhiri dengan "/")
   themeBaseUrl: 'https://isnandar1471.github.io/mikrotik-hotspot-login/tema/',
