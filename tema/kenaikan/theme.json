@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "id": "kenaikan",
+    "name": "Kenaikan Yesus Kristus",
+    "scheme": "light"
+  },
+  "colors": {
+    "bg": "#F3F9FF",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#FFFFFF",
+    "stroke": "#CFE3F5",
+    "text": "#0F2A44",
+    "muted": "#5A7189",
+    "primary": "#0369A1",
+    "primaryText": "#FFFFFF",
+    "soft": "#E3F1FD",
+    "accent": "#CA8A04",
+    "header": "#FFFFFF",
+    "announceBg": "#E3F1FD",
+    "announceText": "#075985",
+    "heroFrom": "#38BDF8",
+    "heroTo": "#0C4A6E"
+  },
+  "fonts": {
+    "heading": {
+      "family": "Playfair Display",
+      "weight": 700,
+      "url": "fonts/playfair-display-700.woff2"
+    },
+    "body": {
+      "family": "Nunito",
+      "weight": 400,
+      "url": "fonts/nunito-400.woff2"
+    }
+  },
+  "shape": {
+    "radius": 18,
+    "buttonRadius": "pill",
+    "inputRadius": 14
+  },
+  "images": {
+    "hero": {
+      "mobile": "images/hero-mobile.svg",
+      "desktop": "images/hero-desktop.svg"
+    },
+    "banner": "images/banner.svg",
+    "success": {
+      "mobile": "images/hero-mobile.svg",
+      "desktop": "images/hero-desktop.svg"
+    },
+    "goodbye": {
+      "mobile": "images/hero-mobile.svg",
+      "desktop": "images/hero-desktop.svg"
+    },
+    "error": {
+      "mobile": "images/hero-mobile.svg",
+      "desktop": "images/hero-desktop.svg"
+    },
+    "background": null
+  },
+  "decor": {
+    "cardAccent": "linear-gradient(90deg, #0369A1, #CA8A04)",
+    "headerAccent": null,
+    "backgroundOpacity": 0.05,
+    "extraCss": false,
+    "animation": {
+      "particles": {
+        "type": "petals",
+        "count": 16,
+        "colors": [
+          "#BAE6FD",
+          "#DBEAFE"
+        ]
+      },
+      "heroMotion": "float",
+      "buttonEffect": null,
+      "successEffect": "confetti-burst",
+      "loader": "dots",
+      "easterEgg": null
+    },
+    "badge": {
+      "text": "6 Mei",
+      "position": "card-top-right"
+    },
+    "cardFrame": null,
+    "icons": {
+      "voucher": "🎟",
+      "member": "👤",
+      "online": "🕊️"
+    },
+    "countdown": null
+  }
+}
