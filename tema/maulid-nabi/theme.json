@@ -1,0 +1,95 @@
+{
+  "meta": {
+    "id": "maulid-nabi",
+    "name": "Maulid Nabi",
+    "scheme": "dark"
+  },
+  "colors": {
+    "bg": "#072A2E",
+    "surface": "#0D3A3F",
+    "surfaceAlt": "#082F33",
+    "stroke": "#24595E",
+    "text": "#F7F1E1",
+    "muted": "#A3C4C6",
+    "primary": "#D9A62E",
+    "primaryText": "#072A2E",
+    "soft": "#134A4F",
+    "accent": "#F3D27A",
+    "success": "#F3D27A",
+    "header": "#0A3337",
+    "announceBg": "#134A4F",
+    "announceText": "#F3D27A",
+    "heroFrom": "#0D4C52",
+    "heroTo": "#031A1C"
+  },
+  "fonts": {
+    "heading": {
+      "family": "Playfair Display",
+      "weight": 700,
+      "url": "fonts/playfair-display-700.woff2"
+    },
+    "body": {
+      "family": "Nunito",
+      "weight": 400,
+      "url": "fonts/nunito-400.woff2"
+    }
+  },
+  "shape": {
+    "radius": 20,
+    "buttonRadius": "pill",
+    "inputRadius": 14,
+    "shadow": "strong"
+  },
+  "images": {
+    "hero": {
+      "mobile": "images/hero-mobile.svg",
+      "desktop": "images/hero-desktop.svg"
+    },
+    "banner": "images/banner.svg",
+    "success": {
+      "mobile": "images/hero-mobile.svg",
+      "desktop": "images/hero-desktop.svg"
+    },
+    "goodbye": {
+      "mobile": "images/hero-mobile.svg",
+      "desktop": "images/hero-desktop.svg"
+    },
+    "error": {
+      "mobile": "images/hero-mobile.svg",
+      "desktop": "images/hero-desktop.svg"
+    },
+    "background": null
+  },
+  "decor": {
+    "cardAccent": "linear-gradient(90deg, transparent, #D9A62E, transparent)",
+    "headerAccent": "lanterns",
+    "backgroundOpacity": 0.06,
+    "extraCss": true,
+    "animation": {
+      "particles": {
+        "type": "stars",
+        "count": 24,
+        "colors": [
+          "#F3D27A",
+          "#FFF1C1"
+        ]
+      },
+      "heroMotion": "sway",
+      "buttonEffect": "shine",
+      "successEffect": "stars-rain",
+      "loader": "moon",
+      "easterEgg": null
+    },
+    "badge": {
+      "text": "12 Rabiulawal",
+      "position": "card-top-right"
+    },
+    "cardFrame": "ornament-corners",
+    "icons": {
+      "voucher": "🎟",
+      "member": "👤",
+      "online": "🕌"
+    },
+    "countdown": null
+  }
+}
