@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "id": "hari-batik",
+    "name": "Hari Batik Nasional",
+    "scheme": "light"
+  },
+  "colors": {
+    "bg": "#F8F5EF",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#FFFFFF",
+    "stroke": "#E3D6C2",
+    "text": "#2A1D14",
+    "muted": "#76624F",
+    "primary": "#1E3A5F",
+    "primaryText": "#F8F5EF",
+    "soft": "#ECE3D4",
+    "accent": "#A0763C",
+    "header": "#FFFFFF",
+    "announceBg": "#1E3A5F",
+    "announceText": "#F3E3C3",
+    "heroFrom": "#2C5282",
+    "heroTo": "#13233D"
+  },
+  "fonts": {
+    "heading": {
+      "family": "DM Serif Display",
+      "weight": 400,
+      "url": "fonts/dm-serif-display-400.woff2"
+    },
+    "body": {
+      "family": "Poppins",
+      "weight": 400,
+      "url": "fonts/poppins-400.woff2"
+    }
+  },
+  "shape": {
+    "radius": 10,
+    "buttonRadius": 10,
+    "inputRadius": 10
+  },
+  "images": {
+    "hero": {
+      "mobile": "images/hero-mobile.svg",
+      "desktop": "images/hero-desktop.svg"
+    },
+    "banner": "images/banner.svg",
+    "success": {
+      "mobile": "images/hero-mobile.svg",
+      "desktop": "images/hero-desktop.svg"
+    },
+    "goodbye": {
+      "mobile": "images/hero-mobile.svg",
+      "desktop": "images/hero-desktop.svg"
+    },
+    "error": {
+      "mobile": "images/hero-mobile.svg",
+      "desktop": "images/hero-desktop.svg"
+    },
+    "background": null
+  },
+  "decor": {
+    "cardAccent": "linear-gradient(90deg, #1E3A5F, #A0763C, #1E3A5F)",
+    "headerAccent": null,
+    "backgroundOpacity": 0.06,
+    "extraCss": false,
+    "animation": {
+      "particles": {
+        "type": "petals",
+        "count": 14,
+        "colors": [
+          "#E7D3B0",
+          "#C8A165"
+        ]
+      },
+      "heroMotion": "sway",
+      "buttonEffect": "shine",
+      "successEffect": "confetti-burst",
+      "loader": "spinner",
+      "easterEgg": null
+    },
+    "badge": {
+      "text": "2 Oktober",
+      "position": "card-top-right"
+    },
+    "cardFrame": "ornament-corners",
+    "icons": {
+      "voucher": "🎟",
+      "member": "👤",
+      "online": "✨"
+    },
+    "countdown": null
+  }
+}

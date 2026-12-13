@@ -1,0 +1,15 @@
+{
+  "announce": "✨ Selamat Hari Batik Nasional, 2 Oktober",
+  "footer": "© 2027 {brand} · Bangga berbatik",
+  "login.heroTitle": "Selamat Hari\nBatik Nasional",
+  "login.heroSubtitle": "Warisan budaya Indonesia untuk dunia.",
+  "login.title": "Selamat Hari Batik! ✨",
+  "login.subtitle": "Masukkan kode voucher untuk mulai internetan.",
+  "login.button": "Masuk",
+  "alogin.title": "Kamu sudah online! ✨",
+  "alogin.subtitle": "Halo {username}, selamat berselancar.",
+  "status.greeting": "Sudah berbatik, {username}? ✨",
+  "logout.title": "Sampai jumpa lagi! 👋",
+  "logout.subtitle": "Kamu sudah logout. Ini ringkasan sesimu:",
+  "error.title": "Ups, ada kendala"
+}
