@@ -1,0 +1,95 @@
+{
+  "meta": {
+    "id": "hari-santri",
+    "name": "Hari Santri",
+    "scheme": "dark"
+  },
+  "colors": {
+    "bg": "#0C2A1C",
+    "surface": "#12392A",
+    "surfaceAlt": "#0E3123",
+    "stroke": "#255C43",
+    "text": "#EEF8F1",
+    "muted": "#A7C7B4",
+    "primary": "#34D399",
+    "primaryText": "#0C2A1C",
+    "soft": "#1A4733",
+    "accent": "#F3D27A",
+    "success": "#34D399",
+    "header": "#0E3123",
+    "announceBg": "#1A4733",
+    "announceText": "#34D399",
+    "heroFrom": "#14573B",
+    "heroTo": "#05170F"
+  },
+  "fonts": {
+    "heading": {
+      "family": "Playfair Display",
+      "weight": 700,
+      "url": "fonts/playfair-display-700.woff2"
+    },
+    "body": {
+      "family": "Nunito",
+      "weight": 400,
+      "url": "fonts/nunito-400.woff2"
+    }
+  },
+  "shape": {
+    "radius": 18,
+    "buttonRadius": "pill",
+    "inputRadius": 14,
+    "shadow": "strong"
+  },
+  "images": {
+    "hero": {
+      "mobile": "images/hero-mobile.svg",
+      "desktop": "images/hero-desktop.svg"
+    },
+    "banner": "images/banner.svg",
+    "success": {
+      "mobile": "images/hero-mobile.svg",
+      "desktop": "images/hero-desktop.svg"
+    },
+    "goodbye": {
+      "mobile": "images/hero-mobile.svg",
+      "desktop": "images/hero-desktop.svg"
+    },
+    "error": {
+      "mobile": "images/hero-mobile.svg",
+      "desktop": "images/hero-desktop.svg"
+    },
+    "background": null
+  },
+  "decor": {
+    "cardAccent": "linear-gradient(90deg, transparent, #34D399, transparent)",
+    "headerAccent": null,
+    "backgroundOpacity": 0.05,
+    "extraCss": false,
+    "animation": {
+      "particles": {
+        "type": "stars",
+        "count": 24,
+        "colors": [
+          "#F3D27A",
+          "#FFFFFF"
+        ]
+      },
+      "heroMotion": "twinkle",
+      "buttonEffect": "shine",
+      "successEffect": "stars-rain",
+      "loader": "moon",
+      "easterEgg": null
+    },
+    "badge": {
+      "text": "22 Oktober",
+      "position": "card-top-right"
+    },
+    "cardFrame": null,
+    "icons": {
+      "voucher": "🎟",
+      "member": "👤",
+      "online": "📖"
+    },
+    "countdown": null
+  }
+}

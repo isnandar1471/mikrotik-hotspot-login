@@ -25,6 +25,7 @@
     { "id": "merdeka", "name": "17 Agustus", "priority": 10, "schedule": [{ "from": "08-01", "to": "08-31" }] },
     { "id": "maulid-nabi", "name": "Maulid Nabi", "priority": 20, "schedule": [{ "from": "2027-08-14", "to": "2027-08-15", "note": "Maulid Nabi Muhammad SAW 1449 H: 15 Agustus 2027 (SKB 3 Menteri)" }] },
     { "id": "hari-batik", "name": "Hari Batik Nasional", "priority": 5, "schedule": [{ "from": "10-02", "to": "10-02" }] },
+    { "id": "hari-santri", "name": "Hari Santri", "priority": 5, "schedule": [{ "from": "10-22", "to": "10-22" }] },
     { "id": "sumpah-pemuda", "name": "Sumpah Pemuda", "priority": 10, "schedule": [{ "from": "10-25", "to": "10-29" }] },
     { "id": "hari-pahlawan", "name": "Hari Pahlawan", "priority": 10, "schedule": [{ "from": "11-08", "to": "11-11" }] }
   ]
