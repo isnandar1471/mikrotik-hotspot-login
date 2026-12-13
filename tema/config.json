@@ -27,6 +27,7 @@
     { "id": "hari-batik", "name": "Hari Batik Nasional", "priority": 5, "schedule": [{ "from": "10-02", "to": "10-02" }] },
     { "id": "hari-santri", "name": "Hari Santri", "priority": 5, "schedule": [{ "from": "10-22", "to": "10-22" }] },
     { "id": "sumpah-pemuda", "name": "Sumpah Pemuda", "priority": 10, "schedule": [{ "from": "10-25", "to": "10-29" }] },
-    { "id": "hari-pahlawan", "name": "Hari Pahlawan", "priority": 10, "schedule": [{ "from": "11-08", "to": "11-11" }] }
+    { "id": "hari-pahlawan", "name": "Hari Pahlawan", "priority": 10, "schedule": [{ "from": "11-08", "to": "11-11" }] },
+    { "id": "hari-guru", "name": "Hari Guru", "priority": 5, "schedule": [{ "from": "11-25", "to": "11-25" }] }
   ]
 }

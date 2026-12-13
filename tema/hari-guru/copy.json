@@ -1,0 +1,13 @@
+{
+  "announce": "📚 Selamat Hari Guru Nasional, 25 November",
+  "footer": "© 2027 {brand} · Guru, pelita bangsa",
+  "login.heroTitle": "Selamat\nHari Guru Nasional",
+  "login.heroSubtitle": "Terima kasih, Guru, pelita yang menerangi jalan kami.",
+  "login.title": "Selamat Hari Guru",
+  "login.subtitle": "Masukkan kode voucher untuk mulai internetan.",
+  "login.button": "Masuk",
+  "alogin.title": "Kamu sudah online 📚",
+  "alogin.subtitle": "Halo {username}, selamat berselancar.",
+  "status.greeting": "Selamat Hari Guru, {username} 📚",
+  "logout.title": "Sampai jumpa lagi! 👋"
+}

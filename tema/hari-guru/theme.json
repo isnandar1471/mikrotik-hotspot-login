@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "id": "hari-guru",
+    "name": "Hari Guru",
+    "scheme": "light"
+  },
+  "colors": {
+    "bg": "#F6F7FC",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#FFFFFF",
+    "stroke": "#D9DDEF",
+    "text": "#1B1F3B",
+    "muted": "#5E6485",
+    "primary": "#4338CA",
+    "primaryText": "#FFFFFF",
+    "soft": "#E6E8F8",
+    "accent": "#F59E0B",
+    "header": "#FFFFFF",
+    "announceBg": "#E6E8F8",
+    "announceText": "#3730A3",
+    "heroFrom": "#4F46E5",
+    "heroTo": "#1E1B4B"
+  },
+  "fonts": {
+    "heading": {
+      "family": "Fraunces",
+      "weight": 700,
+      "url": "fonts/fraunces-700.woff2"
+    },
+    "body": {
+      "family": "Nunito",
+      "weight": 400,
+      "url": "fonts/nunito-400.woff2"
+    }
+  },
+  "shape": {
+    "radius": 18,
+    "buttonRadius": "pill",
+    "inputRadius": 14
+  },
+  "images": {
+    "hero": {
+      "mobile": "images/hero-mobile.svg",
+      "desktop": "images/hero-desktop.svg"
+    },
+    "banner": "images/banner.svg",
+    "success": {
+      "mobile": "images/hero-mobile.svg",
+      "desktop": "images/hero-desktop.svg"
+    },
+    "goodbye": {
+      "mobile": "images/hero-mobile.svg",
+      "desktop": "images/hero-desktop.svg"
+    },
+    "error": {
+      "mobile": "images/hero-mobile.svg",
+      "desktop": "images/hero-desktop.svg"
+    },
+    "background": null
+  },
+  "decor": {
+    "cardAccent": "linear-gradient(90deg, transparent, #4F46E5, transparent)",
+    "headerAccent": null,
+    "backgroundOpacity": 0,
+    "extraCss": false,
+    "animation": {
+      "particles": {
+        "type": "lanterns",
+        "count": 10,
+        "colors": [
+          "#FDE68A",
+          "#FEF3C7"
+        ]
+      },
+      "heroMotion": "float",
+      "buttonEffect": null,
+      "successEffect": "stars-rain",
+      "loader": "dots",
+      "easterEgg": null
+    },
+    "badge": {
+      "text": "25 November",
+      "position": "card-top-right"
+    },
+    "cardFrame": null,
+    "icons": {
+      "voucher": "🎟",
+      "member": "👤",
+      "online": "📚"
+    },
+    "countdown": null
+  }
+}
