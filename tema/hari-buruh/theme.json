@@ -1,0 +1,86 @@
+{
+  "meta": {
+    "id": "hari-buruh",
+    "name": "Hari Buruh",
+    "scheme": "light"
+  },
+  "colors": {
+    "bg": "#F7F7F5",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#FFFFFF",
+    "stroke": "#E2E0DC",
+    "text": "#1C1917",
+    "muted": "#6B6660",
+    "primary": "#C2410C",
+    "primaryText": "#FFFFFF",
+    "soft": "#F1EFEB",
+    "accent": "#334155",
+    "header": "#FFFFFF",
+    "announceBg": "#334155",
+    "announceText": "#FFFFFF",
+    "heroFrom": "#C2410C",
+    "heroTo": "#431407"
+  },
+  "fonts": {
+    "heading": {
+      "family": "Oswald",
+      "weight": 700,
+      "url": "fonts/oswald-700.woff2"
+    },
+    "body": {
+      "family": "Poppins",
+      "weight": 400,
+      "url": "fonts/poppins-400.woff2"
+    }
+  },
+  "shape": {
+    "radius": 6,
+    "buttonRadius": 6,
+    "inputRadius": 6
+  },
+  "images": {
+    "hero": {
+      "mobile": "images/hero-mobile.svg",
+      "desktop": "images/hero-desktop.svg"
+    },
+    "banner": "images/banner.svg",
+    "success": {
+      "mobile": "images/hero-mobile.svg",
+      "desktop": "images/hero-desktop.svg"
+    },
+    "goodbye": {
+      "mobile": "images/hero-mobile.svg",
+      "desktop": "images/hero-desktop.svg"
+    },
+    "error": {
+      "mobile": "images/hero-mobile.svg",
+      "desktop": "images/hero-desktop.svg"
+    },
+    "background": null
+  },
+  "decor": {
+    "cardAccent": "linear-gradient(90deg, #C2410C, #334155)",
+    "headerAccent": null,
+    "backgroundOpacity": 0,
+    "extraCss": false,
+    "animation": {
+      "particles": null,
+      "heroMotion": "wave",
+      "buttonEffect": null,
+      "successEffect": "stars-rain",
+      "loader": "flag",
+      "easterEgg": null
+    },
+    "badge": {
+      "text": "1 Mei",
+      "position": "card-top-right"
+    },
+    "cardFrame": null,
+    "icons": {
+      "voucher": "🎟",
+      "member": "👤",
+      "online": "🛠️"
+    },
+    "countdown": null
+  }
+}
