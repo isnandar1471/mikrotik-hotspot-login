@@ -1,0 +1,15 @@
+{
+  "announce": "🎓 Selamat Hari Pendidikan Nasional, 2 Mei",
+  "footer": "© 2027 {brand} · Tut Wuri Handayani",
+  "login.heroTitle": "Selamat Hari\nPendidikan Nasional",
+  "login.heroSubtitle": "Belajar hari ini, membangun negeri esok hari.",
+  "login.title": "Selamat Hardiknas 🎓",
+  "login.subtitle": "Masukkan kode voucher untuk mulai internetan.",
+  "login.button": "Masuk",
+  "alogin.title": "Kamu sudah online! 🎓",
+  "alogin.subtitle": "Halo {username}, selamat belajar dan berselancar.",
+  "status.greeting": "Semangat belajar, {username}! 📚",
+  "logout.title": "Sampai jumpa lagi! 👋",
+  "logout.subtitle": "Terus semangat belajar. Ini ringkasan sesimu:",
+  "error.title": "Ups, ada kendala"
+}

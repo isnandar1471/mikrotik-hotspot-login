@@ -1,0 +1,92 @@
+{
+  "meta": {
+    "id": "hardiknas",
+    "name": "Hari Pendidikan Nasional",
+    "scheme": "light"
+  },
+  "colors": {
+    "bg": "#F4F7FC",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#FFFFFF",
+    "stroke": "#D6E0F0",
+    "text": "#14213D",
+    "muted": "#5B6B85",
+    "primary": "#1D4ED8",
+    "primaryText": "#FFFFFF",
+    "soft": "#E3EBF8",
+    "accent": "#3F7D4E",
+    "header": "#FFFFFF",
+    "announceBg": "#3F7D4E",
+    "announceText": "#FFFFFF",
+    "heroFrom": "#60A5FA",
+    "heroTo": "#1E3A8A"
+  },
+  "fonts": {
+    "heading": {
+      "family": "Lora",
+      "weight": 700,
+      "url": "fonts/lora-700.woff2"
+    },
+    "body": {
+      "family": "Nunito",
+      "weight": 400,
+      "url": "fonts/nunito-400.woff2"
+    }
+  },
+  "shape": {
+    "radius": 16,
+    "buttonRadius": 12,
+    "inputRadius": 12
+  },
+  "images": {
+    "hero": {
+      "mobile": "images/hero-mobile.svg",
+      "desktop": "images/hero-desktop.svg"
+    },
+    "banner": "images/banner.svg",
+    "success": {
+      "mobile": "images/hero-mobile.svg",
+      "desktop": "images/hero-desktop.svg"
+    },
+    "goodbye": {
+      "mobile": "images/hero-mobile.svg",
+      "desktop": "images/hero-desktop.svg"
+    },
+    "error": {
+      "mobile": "images/hero-mobile.svg",
+      "desktop": "images/hero-desktop.svg"
+    },
+    "background": null
+  },
+  "decor": {
+    "cardAccent": "linear-gradient(90deg, #1D4ED8, #3F7D4E)",
+    "headerAccent": null,
+    "backgroundOpacity": 0.05,
+    "extraCss": false,
+    "animation": {
+      "particles": {
+        "type": "stars",
+        "count": 14,
+        "colors": [
+          "#E9C46A"
+        ]
+      },
+      "heroMotion": "float",
+      "buttonEffect": null,
+      "successEffect": "stars-rain",
+      "loader": "dots",
+      "easterEgg": null
+    },
+    "badge": {
+      "text": "2 Mei",
+      "position": "card-top-right"
+    },
+    "cardFrame": null,
+    "icons": {
+      "voucher": "🎟",
+      "member": "👤",
+      "online": "🎓"
+    },
+    "countdown": null
+  }
+}
