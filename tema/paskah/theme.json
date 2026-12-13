@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "id": "paskah",
+    "name": "Paskah",
+    "scheme": "light"
+  },
+  "colors": {
+    "bg": "#FAF7FD",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#FFFFFF",
+    "stroke": "#E4D9F2",
+    "text": "#2A1A3E",
+    "muted": "#6E5E85",
+    "primary": "#7C3AED",
+    "primaryText": "#FFFFFF",
+    "soft": "#EFE7FB",
+    "accent": "#CA8A04",
+    "header": "#FFFFFF",
+    "announceBg": "#EFE7FB",
+    "announceText": "#5B21B6",
+    "heroFrom": "#8B5CF6",
+    "heroTo": "#4C1D95"
+  },
+  "fonts": {
+    "heading": {
+      "family": "Playfair Display",
+      "weight": 700,
+      "url": "fonts/playfair-display-700.woff2"
+    },
+    "body": {
+      "family": "Nunito",
+      "weight": 400,
+      "url": "fonts/nunito-400.woff2"
+    }
+  },
+  "shape": {
+    "radius": 18,
+    "buttonRadius": "pill",
+    "inputRadius": 14
+  },
+  "images": {
+    "hero": {
+      "mobile": "images/hero-mobile.svg",
+      "desktop": "images/hero-desktop.svg"
+    },
+    "banner": "images/banner.svg",
+    "success": {
+      "mobile": "images/hero-mobile.svg",
+      "desktop": "images/hero-desktop.svg"
+    },
+    "goodbye": {
+      "mobile": "images/hero-mobile.svg",
+      "desktop": "images/hero-desktop.svg"
+    },
+    "error": {
+      "mobile": "images/hero-mobile.svg",
+      "desktop": "images/hero-desktop.svg"
+    },
+    "background": null
+  },
+  "decor": {
+    "cardAccent": "linear-gradient(90deg, #7C3AED, #CA8A04)",
+    "headerAccent": null,
+    "backgroundOpacity": 0.05,
+    "extraCss": false,
+    "animation": {
+      "particles": {
+        "type": "petals",
+        "count": 16,
+        "colors": [
+          "#D8B4FE",
+          "#E9D5FF"
+        ]
+      },
+      "heroMotion": "float",
+      "buttonEffect": null,
+      "successEffect": "confetti-burst",
+      "loader": "dots",
+      "easterEgg": null
+    },
+    "badge": {
+      "text": "Paskah",
+      "position": "card-top-right"
+    },
+    "cardFrame": null,
+    "icons": {
+      "voucher": "🎟",
+      "member": "👤",
+      "online": "🕊️"
+    },
+    "countdown": null
+  }
+}

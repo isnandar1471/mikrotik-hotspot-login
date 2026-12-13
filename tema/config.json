@@ -11,6 +11,7 @@
     { "id": "ramadhan", "name": "Ramadhan", "priority": 10, "schedule": [{ "from": "2027-02-08", "to": "2027-03-09", "note": "Perkiraan 1 Ramadhan 1448 H s/d malam takbiran; menunggu Keputusan Menteri Agama" }] },
     { "id": "nyepi", "name": "Nyepi", "priority": 25, "schedule": [{ "from": "2027-03-08", "to": "2027-03-08", "note": "Hari Suci Nyepi, Tahun Baru Saka 1949: 8 Maret 2027 (SKB 3 Menteri)" }] },
     { "id": "idul-fitri", "name": "Idul Fitri", "priority": 20, "schedule": [{ "from": "2027-03-10", "to": "2027-03-20", "note": "Idulfitri 1448 H: 10–11 Maret 2027 (SKB 3 Menteri), menunggu Keputusan Menteri Agama" }] },
+    { "id": "paskah", "name": "Paskah", "priority": 15, "schedule": [{ "from": "2027-03-26", "to": "2027-03-28", "note": "Wafat Yesus Kristus 26 Maret & Kebangkitan Yesus Kristus (Paskah) 28 Maret 2027 (SKB 3 Menteri)" }] },
     { "id": "kartini", "name": "Hari Kartini", "priority": 10, "schedule": [{ "from": "04-19", "to": "04-22" }] },
     { "id": "idul-adha", "name": "Idul Adha", "priority": 20, "schedule": [{ "from": "2027-05-15", "to": "2027-05-19", "note": "Iduladha 1448 H: 17 Mei 2027 (SKB 3 Menteri), menunggu Keputusan Menteri Agama" }] },
     { "id": "waisak", "name": "Waisak", "priority": 15, "schedule": [{ "from": "2027-05-20", "to": "2027-05-22", "note": "Hari Raya Waisak 2571 BE: 20 Mei 2027 (SKB 3 Menteri)" }] },
