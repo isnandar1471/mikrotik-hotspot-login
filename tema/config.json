@@ -21,6 +21,7 @@
     { "id": "pancasila", "name": "Hari Lahir Pancasila", "priority": 10, "schedule": [{ "from": "05-30", "to": "06-02" }] },
     { "id": "harkitnas", "name": "Hari Kebangkitan Nasional", "priority": 5, "schedule": [{ "from": "05-20", "to": "05-20" }] },
     { "id": "tahun-baru-islam", "name": "Tahun Baru Islam", "priority": 15, "schedule": [{ "from": "2027-06-05", "to": "2027-06-08", "note": "Tahun Baru Islam 1449 H: 6 Juni 2027 (SKB 3 Menteri)" }] },
+    { "id": "hari-anak", "name": "Hari Anak Nasional", "priority": 5, "schedule": [{ "from": "07-23", "to": "07-23" }] },
     { "id": "merdeka", "name": "17 Agustus", "priority": 10, "schedule": [{ "from": "08-01", "to": "08-31" }] },
     { "id": "maulid-nabi", "name": "Maulid Nabi", "priority": 20, "schedule": [{ "from": "2027-08-14", "to": "2027-08-15", "note": "Maulid Nabi Muhammad SAW 1449 H: 15 Agustus 2027 (SKB 3 Menteri)" }] },
     { "id": "sumpah-pemuda", "name": "Sumpah Pemuda", "priority": 10, "schedule": [{ "from": "10-25", "to": "10-29" }] },

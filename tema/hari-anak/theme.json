@@ -1,0 +1,57 @@
+{
+  "meta": {
+    "id": "hari-anak",
+    "name": "Hari Anak Nasional",
+    "scheme": "light"
+  },
+  "colors": {
+    "bg": "#FFF8EE",
+    "stroke": "#FBD9C0",
+    "text": "#2B1A12",
+    "muted": "#7A6655",
+    "primary": "#DB2777",
+    "soft": "#FDE7F1",
+    "accent": "#F59E0B",
+    "announceBg": "#FDE7F1",
+    "announceText": "#9D174D",
+    "heroFrom": "#F59E0B",
+    "heroTo": "#9D174D"
+  },
+  "images": {
+    "hero": {
+      "mobile": "images/hero-mobile.svg",
+      "desktop": "images/hero-desktop.svg"
+    },
+    "banner": "images/banner.svg",
+    "success": {
+      "mobile": "images/hero-mobile.svg",
+      "desktop": "images/hero-desktop.svg"
+    },
+    "goodbye": {
+      "mobile": "images/hero-mobile.svg",
+      "desktop": "images/hero-desktop.svg"
+    },
+    "error": {
+      "mobile": "images/hero-mobile.svg",
+      "desktop": "images/hero-desktop.svg"
+    }
+  },
+  "decor": {
+    "animation": {
+      "particles": {
+        "type": "bubbles",
+        "count": 20,
+        "colors": [
+          "#F9A8D4",
+          "#FDE68A",
+          "#A5F3FC"
+        ]
+      },
+      "heroMotion": "float",
+      "successEffect": "confetti-burst"
+    },
+    "icons": {
+      "online": "🎈"
+    }
+  }
+}
