@@ -1,0 +1,86 @@
+{
+  "meta": {
+    "id": "pancasila",
+    "name": "Hari Lahir Pancasila",
+    "scheme": "light"
+  },
+  "colors": {
+    "bg": "#FBF8F1",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#FFFFFF",
+    "stroke": "#E8DCC0",
+    "text": "#1F1A14",
+    "muted": "#6F6655",
+    "primary": "#A3161A",
+    "primaryText": "#FFFFFF",
+    "soft": "#F5EDDC",
+    "accent": "#8A6A12",
+    "header": "#FFFFFF",
+    "announceBg": "#8A6A12",
+    "announceText": "#FFFFFF",
+    "heroFrom": "#A3161A",
+    "heroTo": "#3A0B0C"
+  },
+  "fonts": {
+    "heading": {
+      "family": "Oswald",
+      "weight": 700,
+      "url": "fonts/oswald-700.woff2"
+    },
+    "body": {
+      "family": "Poppins",
+      "weight": 400,
+      "url": "fonts/poppins-400.woff2"
+    }
+  },
+  "shape": {
+    "radius": 6,
+    "buttonRadius": 6,
+    "inputRadius": 6
+  },
+  "images": {
+    "hero": {
+      "mobile": "images/hero-mobile.svg",
+      "desktop": "images/hero-desktop.svg"
+    },
+    "banner": "images/banner.svg",
+    "success": {
+      "mobile": "images/hero-mobile.svg",
+      "desktop": "images/hero-desktop.svg"
+    },
+    "goodbye": {
+      "mobile": "images/hero-mobile.svg",
+      "desktop": "images/hero-desktop.svg"
+    },
+    "error": {
+      "mobile": "images/hero-mobile.svg",
+      "desktop": "images/hero-desktop.svg"
+    },
+    "background": null
+  },
+  "decor": {
+    "cardAccent": "linear-gradient(90deg, #A3161A, #8A6A12)",
+    "headerAccent": null,
+    "backgroundOpacity": 0,
+    "extraCss": false,
+    "animation": {
+      "particles": null,
+      "heroMotion": "wave",
+      "buttonEffect": null,
+      "successEffect": "stars-rain",
+      "loader": "flag",
+      "easterEgg": null
+    },
+    "badge": {
+      "text": "1 Juni",
+      "position": "card-top-right"
+    },
+    "cardFrame": null,
+    "icons": {
+      "voucher": "🎟",
+      "member": "👤",
+      "online": "🦅"
+    },
+    "countdown": null
+  }
+}
