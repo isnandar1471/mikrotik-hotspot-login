@@ -6,6 +6,7 @@
     { "id": "natal", "name": "Natal", "priority": 15, "schedule": [{ "from": "12-18", "to": "12-27" }] },
     { "id": "hari-ibu", "name": "Hari Ibu", "priority": 20, "schedule": [{ "from": "12-21", "to": "12-22" }] },
     { "id": "tahun-baru", "name": "Tahun Baru", "priority": 15, "schedule": [{ "from": "12-28", "to": "01-03" }] },
+    { "id": "isra-mikraj", "name": "Isra Mikraj", "priority": 20, "schedule": [{ "from": "2027-01-04", "to": "2027-01-06", "note": "Isra Mikraj 1448 H: 5 Januari 2027 (SKB 3 Menteri)" }, { "from": "2027-12-26", "to": "2027-12-27", "note": "Isra Mikraj 1449 H: 26 Desember 2027 (SKB 3 Menteri)" }] },
     { "id": "imlek", "name": "Imlek", "priority": 15, "schedule": [{ "from": "2027-02-01", "to": "2027-02-07", "note": "Tahun Baru Imlek 2578 Kongzili: 6 Februari 2027 (SKB 3 Menteri)" }] },
     { "id": "ramadhan", "name": "Ramadhan", "priority": 10, "schedule": [{ "from": "2027-02-08", "to": "2027-03-09", "note": "Perkiraan 1 Ramadhan 1448 H s/d malam takbiran; menunggu Keputusan Menteri Agama" }] },
     { "id": "nyepi", "name": "Nyepi", "priority": 25, "schedule": [{ "from": "2027-03-08", "to": "2027-03-08", "note": "Hari Suci Nyepi, Tahun Baru Saka 1949: 8 Maret 2027 (SKB 3 Menteri)" }] },
