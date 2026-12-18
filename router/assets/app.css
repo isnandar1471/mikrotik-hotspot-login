@@ -35,9 +35,6 @@
   --art-m: url(img/hero-mobile.svg);
   --art-d: url(img/hero-desktop.svg);
 }
-[data-page=alogin] { --art-m: url(img/hero-mobile.svg); --art-d: url(img/hero-desktop.svg); }
-[data-page=logout] { --art-m: url(img/hero-mobile.svg); --art-d: url(img/hero-desktop.svg); }
-[data-page=error] { --art-m: url(img/hero-mobile.svg); --art-d: url(img/hero-desktop.svg); }
 
 *, *::before, *::after { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
