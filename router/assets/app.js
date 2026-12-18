@@ -8,7 +8,7 @@
   // Teks cadangan untuk bagian yang diisi JS, dipakai sebelum/tanpa theme dari GitHub.
   // Teks lain sudah tertulis langsung di file HTML.
   var FALLBACK_COPY = {
-    'login.title': { default: 'Selamat datang! 👋', pagi: 'Selamat pagi! ☀️', siang: 'Selamat siang! 👋', sore: 'Selamat sore! 🌤', malam: 'Selamat malam! 🌙' },
+    'login.title': { default: 'Selamat datang! 👋', pagi: 'Selamat pagi! ☀️', siang: 'Selamat siang! 👋', sore: 'Selamat sore! 🌤️', malam: 'Selamat malam! 🌙' },
     'login.subtitle': 'Masukkan kode voucher untuk mulai internetan.',
     'login.subtitleMember': 'Masuk dengan username & password member.',
     'login.voucherLabel': 'Kode Voucher',
