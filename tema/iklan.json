@@ -8,14 +8,16 @@
       "image": "iklan/carix-menerima.jpg",
       "imageDesktop": "iklan/carix-menerima-desktop.jpg",
       "link": "https://www.instagram.com/carix_jelantah_nganjuk/",
-      "alt": "Carix Jelantah Nganjuk: menerima minyak jelantah, harga jelas, Nganjuk dan sekitarnya"
+      "alt": "Carix Jelantah Nganjuk: menerima minyak jelantah, harga jelas, Nganjuk dan sekitarnya",
+      "linkBeforeLogin": true
     },
     {
       "id": "carix-setor",
       "image": "iklan/carix-setor.jpg",
       "imageDesktop": "iklan/carix-setor-desktop.jpg",
       "link": "https://www.instagram.com/carix_jelantah_nganjuk/",
-      "alt": "Carix Jelantah Nganjuk: setorkan minyak jelantah, harga bersaing, siap jemput 24 jam"
+      "alt": "Carix Jelantah Nganjuk: setorkan minyak jelantah, harga bersaing, siap jemput 24 jam",
+      "linkBeforeLogin": true
     }
   ]
 }
